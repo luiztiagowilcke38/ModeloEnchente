@@ -1,0 +1,751 @@
+estado,municipio,bacia,ano,probabilidade,nivel_alerta,cor_alerta,acao_recomendada,populacao_exposta,populacao_afetada_estimada,dano_estimado_reais,evento_projetado
+SC,Blumenau,Itajaí-Açu,2026,0.85,EMERGENCIA,Vermelho,Evacuação imediata,361855,19924,117596393,True
+SC,Blumenau,Itajaí-Açu,2027,0.867,EMERGENCIA,Vermelho,Evacuação imediata,361855,37419,544069220,True
+SC,Blumenau,Itajaí-Açu,2028,0.884,EMERGENCIA,Vermelho,Evacuação imediata,361855,26030,347525685,False
+SC,Blumenau,Itajaí-Açu,2029,0.901,EMERGENCIA,Vermelho,Evacuação imediata,361855,40453,457206107,True
+SC,Blumenau,Itajaí-Açu,2030,0.918,EMERGENCIA,Vermelho,Evacuação imediata,361855,49016,477993923,True
+SC,Blumenau,Itajaí-Açu,2031,0.935,EMERGENCIA,Vermelho,Evacuação imediata,361855,44805,387422386,True
+SC,Blumenau,Itajaí-Açu,2032,0.952,EMERGENCIA,Vermelho,Evacuação imediata,361855,39415,243677677,True
+SC,Blumenau,Itajaí-Açu,2033,0.969,EMERGENCIA,Vermelho,Evacuação imediata,361855,44805,457482752,True
+SC,Blumenau,Itajaí-Açu,2034,0.986,EMERGENCIA,Vermelho,Evacuação imediata,361855,26512,191051763,True
+SC,Blumenau,Itajaí-Açu,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,34211,421745775,True
+SC,Blumenau,Itajaí-Açu,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,20930,193390417,True
+SC,Blumenau,Itajaí-Açu,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,33422,446823271,True
+SC,Blumenau,Itajaí-Açu,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,31810,356041615,True
+SC,Blumenau,Itajaí-Açu,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,33070,479421729,True
+SC,Blumenau,Itajaí-Açu,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,35374,372101259,True
+SC,Blumenau,Itajaí-Açu,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,37975,437335294,True
+SC,Blumenau,Itajaí-Açu,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,18433,248656141,True
+SC,Blumenau,Itajaí-Açu,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,21063,181086945,True
+SC,Blumenau,Itajaí-Açu,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,53478,664409778,True
+SC,Blumenau,Itajaí-Açu,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,53371,430007698,True
+SC,Blumenau,Itajaí-Açu,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,35575,483934846,True
+SC,Blumenau,Itajaí-Açu,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,42779,320304627,True
+SC,Blumenau,Itajaí-Açu,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,48940,338933810,True
+SC,Blumenau,Itajaí-Açu,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,39733,244975864,True
+SC,Blumenau,Itajaí-Açu,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,361855,42456,462753323,True
+SC,Itajaí,Itajaí-Açu,2026,0.8,EMERGENCIA,Vermelho,Evacuação imediata,223112,12087,157384485,True
+SC,Itajaí,Itajaí-Açu,2027,0.816,EMERGENCIA,Vermelho,Evacuação imediata,223112,12257,155493758,True
+SC,Itajaí,Itajaí-Açu,2028,0.832,EMERGENCIA,Vermelho,Evacuação imediata,223112,12674,88145086,True
+SC,Itajaí,Itajaí-Açu,2029,0.848,EMERGENCIA,Vermelho,Evacuação imediata,223112,20503,135973085,True
+SC,Itajaí,Itajaí-Açu,2030,0.864,EMERGENCIA,Vermelho,Evacuação imediata,223112,11961,90684187,True
+SC,Itajaí,Itajaí-Açu,2031,0.88,EMERGENCIA,Vermelho,Evacuação imediata,223112,22454,193029342,True
+SC,Itajaí,Itajaí-Açu,2032,0.896,EMERGENCIA,Vermelho,Evacuação imediata,223112,16004,108774565,True
+SC,Itajaí,Itajaí-Açu,2033,0.912,EMERGENCIA,Vermelho,Evacuação imediata,223112,12355,159883454,True
+SC,Itajaí,Itajaí-Açu,2034,0.928,EMERGENCIA,Vermelho,Evacuação imediata,223112,16255,233977064,True
+SC,Itajaí,Itajaí-Açu,2035,0.944,EMERGENCIA,Vermelho,Evacuação imediata,223112,21023,162268773,True
+SC,Itajaí,Itajaí-Açu,2036,0.96,EMERGENCIA,Vermelho,Evacuação imediata,223112,26877,135456137,True
+SC,Itajaí,Itajaí-Açu,2037,0.976,EMERGENCIA,Vermelho,Evacuação imediata,223112,29673,197008140,True
+SC,Itajaí,Itajaí-Açu,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,12525,108058501,True
+SC,Itajaí,Itajaí-Açu,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,31185,351251325,True
+SC,Itajaí,Itajaí-Açu,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,25078,262161513,True
+SC,Itajaí,Itajaí-Açu,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,14264,122145358,True
+SC,Itajaí,Itajaí-Açu,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,23586,172291713,True
+SC,Itajaí,Itajaí-Açu,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,18412,238272223,True
+SC,Itajaí,Itajaí-Açu,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,25018,310560761,True
+SC,Itajaí,Itajaí-Açu,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,20110,301032622,True
+SC,Itajaí,Itajaí-Açu,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,17757,196192200,True
+SC,Itajaí,Itajaí-Açu,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,22935,193307252,True
+SC,Itajaí,Itajaí-Açu,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,16943,115480178,True
+SC,Itajaí,Itajaí-Açu,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,28921,358898674,True
+SC,Itajaí,Itajaí-Açu,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,223112,14663,74375842,True
+SC,Brusque,Itajaí-Mirim,2026,0.75,EMERGENCIA,Vermelho,Evacuação imediata,140469,13997,75961014,True
+SC,Brusque,Itajaí-Mirim,2027,0.765,EMERGENCIA,Vermelho,Evacuação imediata,140469,7229,50023692,True
+SC,Brusque,Itajaí-Mirim,2028,0.78,EMERGENCIA,Vermelho,Evacuação imediata,140469,7503,102543308,True
+SC,Brusque,Itajaí-Mirim,2029,0.795,EMERGENCIA,Vermelho,Evacuação imediata,140469,16736,218542882,False
+SC,Brusque,Itajaí-Mirim,2030,0.81,EMERGENCIA,Vermelho,Evacuação imediata,140469,9883,57987072,False
+SC,Brusque,Itajaí-Mirim,2031,0.825,EMERGENCIA,Vermelho,Evacuação imediata,140469,13242,91292336,True
+SC,Brusque,Itajaí-Mirim,2032,0.84,EMERGENCIA,Vermelho,Evacuação imediata,140469,15870,179769227,True
+SC,Brusque,Itajaí-Mirim,2033,0.855,EMERGENCIA,Vermelho,Evacuação imediata,140469,15990,132205660,True
+SC,Brusque,Itajaí-Mirim,2034,0.87,EMERGENCIA,Vermelho,Evacuação imediata,140469,6678,95477741,False
+SC,Brusque,Itajaí-Mirim,2035,0.885,EMERGENCIA,Vermelho,Evacuação imediata,140469,16359,92708755,True
+SC,Brusque,Itajaí-Mirim,2036,0.9,EMERGENCIA,Vermelho,Evacuação imediata,140469,7880,43595558,True
+SC,Brusque,Itajaí-Mirim,2037,0.915,EMERGENCIA,Vermelho,Evacuação imediata,140469,8970,93634975,True
+SC,Brusque,Itajaí-Mirim,2038,0.93,EMERGENCIA,Vermelho,Evacuação imediata,140469,9851,103237467,True
+SC,Brusque,Itajaí-Mirim,2039,0.945,EMERGENCIA,Vermelho,Evacuação imediata,140469,9801,111863144,True
+SC,Brusque,Itajaí-Mirim,2040,0.96,EMERGENCIA,Vermelho,Evacuação imediata,140469,8812,53452694,True
+SC,Brusque,Itajaí-Mirim,2041,0.975,EMERGENCIA,Vermelho,Evacuação imediata,140469,6856,40050405,True
+SC,Brusque,Itajaí-Mirim,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,16641,94884699,True
+SC,Brusque,Itajaí-Mirim,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,20432,195889580,True
+SC,Brusque,Itajaí-Mirim,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,9332,75665685,True
+SC,Brusque,Itajaí-Mirim,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,12950,188707411,True
+SC,Brusque,Itajaí-Mirim,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,19283,266062363,True
+SC,Brusque,Itajaí-Mirim,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,19316,156833525,True
+SC,Brusque,Itajaí-Mirim,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,13748,147280921,True
+SC,Brusque,Itajaí-Mirim,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,10251,103952432,True
+SC,Brusque,Itajaí-Mirim,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,140469,9468,128141436,True
+SC,Rio do Sul,Itajaí-Açu,2026,0.82,EMERGENCIA,Vermelho,Evacuação imediata,74245,8663,88765117,False
+SC,Rio do Sul,Itajaí-Açu,2027,0.836,EMERGENCIA,Vermelho,Evacuação imediata,74245,6237,57863145,True
+SC,Rio do Sul,Itajaí-Açu,2028,0.853,EMERGENCIA,Vermelho,Evacuação imediata,74245,3362,32135833,True
+SC,Rio do Sul,Itajaí-Açu,2029,0.869,EMERGENCIA,Vermelho,Evacuação imediata,74245,3592,31618603,True
+SC,Rio do Sul,Itajaí-Açu,2030,0.886,EMERGENCIA,Vermelho,Evacuação imediata,74245,9103,108729484,True
+SC,Rio do Sul,Itajaí-Açu,2031,0.902,EMERGENCIA,Vermelho,Evacuação imediata,74245,3931,23477488,True
+SC,Rio do Sul,Itajaí-Açu,2032,0.918,EMERGENCIA,Vermelho,Evacuação imediata,74245,4449,38140367,True
+SC,Rio do Sul,Itajaí-Açu,2033,0.935,EMERGENCIA,Vermelho,Evacuação imediata,74245,9653,54298746,True
+SC,Rio do Sul,Itajaí-Açu,2034,0.951,EMERGENCIA,Vermelho,Evacuação imediata,74245,8305,77918288,True
+SC,Rio do Sul,Itajaí-Açu,2035,0.968,EMERGENCIA,Vermelho,Evacuação imediata,74245,4203,38067880,True
+SC,Rio do Sul,Itajaí-Açu,2036,0.984,EMERGENCIA,Vermelho,Evacuação imediata,74245,3901,43874694,True
+SC,Rio do Sul,Itajaí-Açu,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,5501,73923217,True
+SC,Rio do Sul,Itajaí-Açu,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,7027,58515661,True
+SC,Rio do Sul,Itajaí-Açu,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,6450,67759381,True
+SC,Rio do Sul,Itajaí-Açu,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,8180,109766764,True
+SC,Rio do Sul,Itajaí-Açu,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,5737,29231922,True
+SC,Rio do Sul,Itajaí-Açu,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,8345,53331507,True
+SC,Rio do Sul,Itajaí-Açu,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,8196,52649993,True
+SC,Rio do Sul,Itajaí-Açu,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,4199,21950138,True
+SC,Rio do Sul,Itajaí-Açu,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,8460,116399241,True
+SC,Rio do Sul,Itajaí-Açu,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,3727,32687520,True
+SC,Rio do Sul,Itajaí-Açu,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,9937,73033328,True
+SC,Rio do Sul,Itajaí-Açu,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,10503,113931698,True
+SC,Rio do Sul,Itajaí-Açu,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,9170,50491597,True
+SC,Rio do Sul,Itajaí-Açu,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,74245,10285,64546669,True
+SC,Tubarão,Tubarão,2026,0.7,EMERGENCIA,Vermelho,Evacuação imediata,108251,6758,66289898,True
+SC,Tubarão,Tubarão,2027,0.714,EMERGENCIA,Vermelho,Evacuação imediata,108251,8741,91505874,False
+SC,Tubarão,Tubarão,2028,0.728,EMERGENCIA,Vermelho,Evacuação imediata,108251,5689,77157763,False
+SC,Tubarão,Tubarão,2029,0.742,EMERGENCIA,Vermelho,Evacuação imediata,108251,10526,68636863,True
+SC,Tubarão,Tubarão,2030,0.756,EMERGENCIA,Vermelho,Evacuação imediata,108251,6688,49110842,True
+SC,Tubarão,Tubarão,2031,0.77,EMERGENCIA,Vermelho,Evacuação imediata,108251,9046,76704521,True
+SC,Tubarão,Tubarão,2032,0.784,EMERGENCIA,Vermelho,Evacuação imediata,108251,11769,162804011,True
+SC,Tubarão,Tubarão,2033,0.798,EMERGENCIA,Vermelho,Evacuação imediata,108251,4631,39996567,True
+SC,Tubarão,Tubarão,2034,0.812,EMERGENCIA,Vermelho,Evacuação imediata,108251,11786,147410758,False
+SC,Tubarão,Tubarão,2035,0.826,EMERGENCIA,Vermelho,Evacuação imediata,108251,8023,77591714,True
+SC,Tubarão,Tubarão,2036,0.84,EMERGENCIA,Vermelho,Evacuação imediata,108251,6302,56312430,True
+SC,Tubarão,Tubarão,2037,0.854,EMERGENCIA,Vermelho,Evacuação imediata,108251,9336,80267028,True
+SC,Tubarão,Tubarão,2038,0.868,EMERGENCIA,Vermelho,Evacuação imediata,108251,5484,35842430,True
+SC,Tubarão,Tubarão,2039,0.882,EMERGENCIA,Vermelho,Evacuação imediata,108251,11512,153909850,True
+SC,Tubarão,Tubarão,2040,0.896,EMERGENCIA,Vermelho,Evacuação imediata,108251,9650,127910932,True
+SC,Tubarão,Tubarão,2041,0.91,EMERGENCIA,Vermelho,Evacuação imediata,108251,14278,201550747,True
+SC,Tubarão,Tubarão,2042,0.924,EMERGENCIA,Vermelho,Evacuação imediata,108251,5945,65121854,True
+SC,Tubarão,Tubarão,2043,0.938,EMERGENCIA,Vermelho,Evacuação imediata,108251,6767,93123504,True
+SC,Tubarão,Tubarão,2044,0.952,EMERGENCIA,Vermelho,Evacuação imediata,108251,7131,76097747,True
+SC,Tubarão,Tubarão,2045,0.966,EMERGENCIA,Vermelho,Evacuação imediata,108251,9549,113808340,True
+SC,Tubarão,Tubarão,2046,0.98,EMERGENCIA,Vermelho,Evacuação imediata,108251,9646,137226239,True
+SC,Tubarão,Tubarão,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,108251,6115,62564570,True
+SC,Tubarão,Tubarão,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,108251,15282,197370065,True
+SC,Tubarão,Tubarão,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,108251,6232,52507839,True
+SC,Tubarão,Tubarão,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,108251,7358,60220819,True
+SC,Joinville,Cubatão,2026,0.65,ALERTA,Laranja,Preparar evacuação,604708,41361,356392358,True
+SC,Joinville,Cubatão,2027,0.663,ALERTA,Laranja,Preparar evacuação,604708,37586,419232842,True
+SC,Joinville,Cubatão,2028,0.676,ALERTA,Laranja,Preparar evacuação,604708,48171,453209445,False
+SC,Joinville,Cubatão,2029,0.689,ALERTA,Laranja,Preparar evacuação,604708,50668,491160527,True
+SC,Joinville,Cubatão,2030,0.702,EMERGENCIA,Vermelho,Evacuação imediata,604708,27992,406283105,False
+SC,Joinville,Cubatão,2031,0.715,EMERGENCIA,Vermelho,Evacuação imediata,604708,41235,538196495,True
+SC,Joinville,Cubatão,2032,0.728,EMERGENCIA,Vermelho,Evacuação imediata,604708,65992,782174445,True
+SC,Joinville,Cubatão,2033,0.741,EMERGENCIA,Vermelho,Evacuação imediata,604708,23359,188560951,True
+SC,Joinville,Cubatão,2034,0.754,EMERGENCIA,Vermelho,Evacuação imediata,604708,52020,484916060,True
+SC,Joinville,Cubatão,2035,0.767,EMERGENCIA,Vermelho,Evacuação imediata,604708,49848,670787855,True
+SC,Joinville,Cubatão,2036,0.78,EMERGENCIA,Vermelho,Evacuação imediata,604708,62720,756457499,True
+SC,Joinville,Cubatão,2037,0.793,EMERGENCIA,Vermelho,Evacuação imediata,604708,30200,408644391,True
+SC,Joinville,Cubatão,2038,0.806,EMERGENCIA,Vermelho,Evacuação imediata,604708,51128,754990025,False
+SC,Joinville,Cubatão,2039,0.819,EMERGENCIA,Vermelho,Evacuação imediata,604708,59595,748627019,True
+SC,Joinville,Cubatão,2040,0.832,EMERGENCIA,Vermelho,Evacuação imediata,604708,45925,454018357,True
+SC,Joinville,Cubatão,2041,0.845,EMERGENCIA,Vermelho,Evacuação imediata,604708,64478,888825884,True
+SC,Joinville,Cubatão,2042,0.858,EMERGENCIA,Vermelho,Evacuação imediata,604708,39295,316615592,True
+SC,Joinville,Cubatão,2043,0.871,EMERGENCIA,Vermelho,Evacuação imediata,604708,76433,977570232,True
+SC,Joinville,Cubatão,2044,0.884,EMERGENCIA,Vermelho,Evacuação imediata,604708,44758,615032650,True
+SC,Joinville,Cubatão,2045,0.897,EMERGENCIA,Vermelho,Evacuação imediata,604708,55464,353944993,True
+SC,Joinville,Cubatão,2046,0.91,EMERGENCIA,Vermelho,Evacuação imediata,604708,60115,572916849,True
+SC,Joinville,Cubatão,2047,0.923,EMERGENCIA,Vermelho,Evacuação imediata,604708,61286,442826704,True
+SC,Joinville,Cubatão,2048,0.936,EMERGENCIA,Vermelho,Evacuação imediata,604708,53805,410489666,True
+SC,Joinville,Cubatão,2049,0.949,EMERGENCIA,Vermelho,Evacuação imediata,604708,78159,707310363,True
+SC,Joinville,Cubatão,2050,0.962,EMERGENCIA,Vermelho,Evacuação imediata,604708,50595,255845858,True
+SC,Jaraguá do Sul,Itapocu,2026,0.6,ALERTA,Laranja,Preparar evacuação,181173,9651,132960868,False
+SC,Jaraguá do Sul,Itapocu,2027,0.612,ALERTA,Laranja,Preparar evacuação,181173,7985,100915812,True
+SC,Jaraguá do Sul,Itapocu,2028,0.624,ALERTA,Laranja,Preparar evacuação,181173,8123,112662526,False
+SC,Jaraguá do Sul,Itapocu,2029,0.636,ALERTA,Laranja,Preparar evacuação,181173,5968,84248723,False
+SC,Jaraguá do Sul,Itapocu,2030,0.648,ALERTA,Laranja,Preparar evacuação,181173,17342,239441223,True
+SC,Jaraguá do Sul,Itapocu,2031,0.66,ALERTA,Laranja,Preparar evacuação,181173,8267,66859805,False
+SC,Jaraguá do Sul,Itapocu,2032,0.672,ALERTA,Laranja,Preparar evacuação,181173,15306,153400745,False
+SC,Jaraguá do Sul,Itapocu,2033,0.684,ALERTA,Laranja,Preparar evacuação,181173,15921,209893996,True
+SC,Jaraguá do Sul,Itapocu,2034,0.696,ALERTA,Laranja,Preparar evacuação,181173,13235,187101613,False
+SC,Jaraguá do Sul,Itapocu,2035,0.708,EMERGENCIA,Vermelho,Evacuação imediata,181173,6637,43004170,False
+SC,Jaraguá do Sul,Itapocu,2036,0.72,EMERGENCIA,Vermelho,Evacuação imediata,181173,16021,234702201,False
+SC,Jaraguá do Sul,Itapocu,2037,0.732,EMERGENCIA,Vermelho,Evacuação imediata,181173,8675,125643675,True
+SC,Jaraguá do Sul,Itapocu,2038,0.744,EMERGENCIA,Vermelho,Evacuação imediata,181173,16992,87430998,False
+SC,Jaraguá do Sul,Itapocu,2039,0.756,EMERGENCIA,Vermelho,Evacuação imediata,181173,13433,80180145,True
+SC,Jaraguá do Sul,Itapocu,2040,0.768,EMERGENCIA,Vermelho,Evacuação imediata,181173,16412,121728052,True
+SC,Jaraguá do Sul,Itapocu,2041,0.78,EMERGENCIA,Vermelho,Evacuação imediata,181173,17049,249296028,False
+SC,Jaraguá do Sul,Itapocu,2042,0.792,EMERGENCIA,Vermelho,Evacuação imediata,181173,19057,251235944,False
+SC,Jaraguá do Sul,Itapocu,2043,0.804,EMERGENCIA,Vermelho,Evacuação imediata,181173,12630,68651995,True
+SC,Jaraguá do Sul,Itapocu,2044,0.816,EMERGENCIA,Vermelho,Evacuação imediata,181173,8139,81909364,True
+SC,Jaraguá do Sul,Itapocu,2045,0.828,EMERGENCIA,Vermelho,Evacuação imediata,181173,11849,166420560,True
+SC,Jaraguá do Sul,Itapocu,2046,0.84,EMERGENCIA,Vermelho,Evacuação imediata,181173,10560,94011811,True
+SC,Jaraguá do Sul,Itapocu,2047,0.852,EMERGENCIA,Vermelho,Evacuação imediata,181173,18979,177753689,False
+SC,Jaraguá do Sul,Itapocu,2048,0.864,EMERGENCIA,Vermelho,Evacuação imediata,181173,12334,128716334,True
+SC,Jaraguá do Sul,Itapocu,2049,0.876,EMERGENCIA,Vermelho,Evacuação imediata,181173,13209,103763964,True
+SC,Jaraguá do Sul,Itapocu,2050,0.888,EMERGENCIA,Vermelho,Evacuação imediata,181173,19776,235306436,False
+SC,Gaspar,Itajaí-Açu,2026,0.78,EMERGENCIA,Vermelho,Evacuação imediata,71649,8276,70101258,True
+SC,Gaspar,Itajaí-Açu,2027,0.796,EMERGENCIA,Vermelho,Evacuação imediata,71649,4170,26115231,True
+SC,Gaspar,Itajaí-Açu,2028,0.811,EMERGENCIA,Vermelho,Evacuação imediata,71649,7033,67227235,True
+SC,Gaspar,Itajaí-Açu,2029,0.827,EMERGENCIA,Vermelho,Evacuação imediata,71649,5832,29427432,True
+SC,Gaspar,Itajaí-Açu,2030,0.842,EMERGENCIA,Vermelho,Evacuação imediata,71649,8144,44577694,True
+SC,Gaspar,Itajaí-Açu,2031,0.858,EMERGENCIA,Vermelho,Evacuação imediata,71649,6924,88365943,False
+SC,Gaspar,Itajaí-Açu,2032,0.874,EMERGENCIA,Vermelho,Evacuação imediata,71649,4213,52397652,True
+SC,Gaspar,Itajaí-Açu,2033,0.889,EMERGENCIA,Vermelho,Evacuação imediata,71649,9519,48725965,True
+SC,Gaspar,Itajaí-Açu,2034,0.905,EMERGENCIA,Vermelho,Evacuação imediata,71649,4889,52906827,True
+SC,Gaspar,Itajaí-Açu,2035,0.92,EMERGENCIA,Vermelho,Evacuação imediata,71649,7247,38436530,True
+SC,Gaspar,Itajaí-Açu,2036,0.936,EMERGENCIA,Vermelho,Evacuação imediata,71649,3535,24376057,True
+SC,Gaspar,Itajaí-Açu,2037,0.952,EMERGENCIA,Vermelho,Evacuação imediata,71649,9488,122313283,True
+SC,Gaspar,Itajaí-Açu,2038,0.967,EMERGENCIA,Vermelho,Evacuação imediata,71649,3727,49282499,True
+SC,Gaspar,Itajaí-Açu,2039,0.983,EMERGENCIA,Vermelho,Evacuação imediata,71649,9581,119445339,True
+SC,Gaspar,Itajaí-Açu,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,9515,67539167,True
+SC,Gaspar,Itajaí-Açu,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,8501,89177756,True
+SC,Gaspar,Itajaí-Açu,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,4543,62593580,True
+SC,Gaspar,Itajaí-Açu,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,10592,154986595,True
+SC,Gaspar,Itajaí-Açu,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,6741,84254237,True
+SC,Gaspar,Itajaí-Açu,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,8545,89304126,True
+SC,Gaspar,Itajaí-Açu,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,6202,77815026,True
+SC,Gaspar,Itajaí-Açu,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,7482,63353475,True
+SC,Gaspar,Itajaí-Açu,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,4939,67643617,True
+SC,Gaspar,Itajaí-Açu,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,4437,24153534,True
+SC,Gaspar,Itajaí-Açu,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,71649,8449,112315412,True
+SC,Ilhota,Itajaí-Açu,2026,0.88,EMERGENCIA,Vermelho,Evacuação imediata,14332,1883,27413029,True
+SC,Ilhota,Itajaí-Açu,2027,0.898,EMERGENCIA,Vermelho,Evacuação imediata,14332,817,9533026,True
+SC,Ilhota,Itajaí-Açu,2028,0.915,EMERGENCIA,Vermelho,Evacuação imediata,14332,1388,18073918,True
+SC,Ilhota,Itajaí-Açu,2029,0.933,EMERGENCIA,Vermelho,Evacuação imediata,14332,1393,16784989,False
+SC,Ilhota,Itajaí-Açu,2030,0.95,EMERGENCIA,Vermelho,Evacuação imediata,14332,1018,7884975,True
+SC,Ilhota,Itajaí-Açu,2031,0.968,EMERGENCIA,Vermelho,Evacuação imediata,14332,931,13374995,True
+SC,Ilhota,Itajaí-Açu,2032,0.986,EMERGENCIA,Vermelho,Evacuação imediata,14332,1052,12890579,True
+SC,Ilhota,Itajaí-Açu,2033,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,898,6880290,True
+SC,Ilhota,Itajaí-Açu,2034,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1859,13254267,True
+SC,Ilhota,Itajaí-Açu,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1369,12814054,True
+SC,Ilhota,Itajaí-Açu,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,898,11620305,True
+SC,Ilhota,Itajaí-Açu,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1178,8723775,True
+SC,Ilhota,Itajaí-Açu,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1919,18066912,True
+SC,Ilhota,Itajaí-Açu,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1282,18267205,True
+SC,Ilhota,Itajaí-Açu,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1318,11421081,True
+SC,Ilhota,Itajaí-Açu,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1415,12713692,True
+SC,Ilhota,Itajaí-Açu,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1821,22556911,True
+SC,Ilhota,Itajaí-Açu,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,768,4508417,True
+SC,Ilhota,Itajaí-Açu,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,2042,10980101,True
+SC,Ilhota,Itajaí-Açu,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1463,10708522,True
+SC,Ilhota,Itajaí-Açu,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,758,5334923,True
+SC,Ilhota,Itajaí-Açu,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1794,22252183,True
+SC,Ilhota,Itajaí-Açu,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1831,22389204,True
+SC,Ilhota,Itajaí-Açu,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,810,7375592,True
+SC,Ilhota,Itajaí-Açu,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,14332,1315,16556008,True
+SC,Timbó,Benedito,2026,0.72,EMERGENCIA,Vermelho,Evacuação imediata,44830,4638,68965744,False
+SC,Timbó,Benedito,2027,0.734,EMERGENCIA,Vermelho,Evacuação imediata,44830,1815,15329415,True
+SC,Timbó,Benedito,2028,0.749,EMERGENCIA,Vermelho,Evacuação imediata,44830,2544,14839613,False
+SC,Timbó,Benedito,2029,0.763,EMERGENCIA,Vermelho,Evacuação imediata,44830,4335,40758190,True
+SC,Timbó,Benedito,2030,0.778,EMERGENCIA,Vermelho,Evacuação imediata,44830,4875,33345309,True
+SC,Timbó,Benedito,2031,0.792,EMERGENCIA,Vermelho,Evacuação imediata,44830,2657,16092745,False
+SC,Timbó,Benedito,2032,0.806,EMERGENCIA,Vermelho,Evacuação imediata,44830,5012,56081420,True
+SC,Timbó,Benedito,2033,0.821,EMERGENCIA,Vermelho,Evacuação imediata,44830,3196,43193274,True
+SC,Timbó,Benedito,2034,0.835,EMERGENCIA,Vermelho,Evacuação imediata,44830,2318,17521264,True
+SC,Timbó,Benedito,2035,0.85,EMERGENCIA,Vermelho,Evacuação imediata,44830,5281,33419973,True
+SC,Timbó,Benedito,2036,0.864,EMERGENCIA,Vermelho,Evacuação imediata,44830,2780,23043107,True
+SC,Timbó,Benedito,2037,0.878,EMERGENCIA,Vermelho,Evacuação imediata,44830,3239,27396403,False
+SC,Timbó,Benedito,2038,0.893,EMERGENCIA,Vermelho,Evacuação imediata,44830,2312,17018564,True
+SC,Timbó,Benedito,2039,0.907,EMERGENCIA,Vermelho,Evacuação imediata,44830,2958,16002034,True
+SC,Timbó,Benedito,2040,0.922,EMERGENCIA,Vermelho,Evacuação imediata,44830,2477,12625234,True
+SC,Timbó,Benedito,2041,0.936,EMERGENCIA,Vermelho,Evacuação imediata,44830,3152,31450973,True
+SC,Timbó,Benedito,2042,0.95,EMERGENCIA,Vermelho,Evacuação imediata,44830,3327,24885206,True
+SC,Timbó,Benedito,2043,0.965,EMERGENCIA,Vermelho,Evacuação imediata,44830,4735,36258599,True
+SC,Timbó,Benedito,2044,0.979,EMERGENCIA,Vermelho,Evacuação imediata,44830,3405,34086804,True
+SC,Timbó,Benedito,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,44830,2391,17578447,True
+SC,Timbó,Benedito,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,44830,3540,31938701,True
+SC,Timbó,Benedito,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,44830,3220,22411056,True
+SC,Timbó,Benedito,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,44830,5539,32727373,True
+SC,Timbó,Benedito,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,44830,5723,59712875,True
+SC,Timbó,Benedito,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,44830,4827,41010446,True
+PR,União da Vitória,Iguaçu,2026,0.88,EMERGENCIA,Vermelho,Evacuação imediata,57785,3079,43569387,True
+PR,União da Vitória,Iguaçu,2027,0.898,EMERGENCIA,Vermelho,Evacuação imediata,57785,3432,33653873,True
+PR,União da Vitória,Iguaçu,2028,0.915,EMERGENCIA,Vermelho,Evacuação imediata,57785,2930,42063053,True
+PR,União da Vitória,Iguaçu,2029,0.933,EMERGENCIA,Vermelho,Evacuação imediata,57785,3556,37121763,True
+PR,União da Vitória,Iguaçu,2030,0.95,EMERGENCIA,Vermelho,Evacuação imediata,57785,2807,34394928,True
+PR,União da Vitória,Iguaçu,2031,0.968,EMERGENCIA,Vermelho,Evacuação imediata,57785,3557,23147732,True
+PR,União da Vitória,Iguaçu,2032,0.986,EMERGENCIA,Vermelho,Evacuação imediata,57785,3904,50027185,True
+PR,União da Vitória,Iguaçu,2033,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,7194,43639932,True
+PR,União da Vitória,Iguaçu,2034,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,5150,37307417,True
+PR,União da Vitória,Iguaçu,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,5881,55520960,True
+PR,União da Vitória,Iguaçu,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,6736,50309368,True
+PR,União da Vitória,Iguaçu,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,4493,28043714,True
+PR,União da Vitória,Iguaçu,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,3430,37716482,True
+PR,União da Vitória,Iguaçu,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,7369,68000511,True
+PR,União da Vitória,Iguaçu,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,4286,31012386,True
+PR,União da Vitória,Iguaçu,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,3586,25752542,True
+PR,União da Vitória,Iguaçu,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,6765,69810980,True
+PR,União da Vitória,Iguaçu,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,7101,60460652,True
+PR,União da Vitória,Iguaçu,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,7281,69977191,True
+PR,União da Vitória,Iguaçu,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,4906,73209213,True
+PR,União da Vitória,Iguaçu,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,7355,49342449,True
+PR,União da Vitória,Iguaçu,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,3524,28603355,True
+PR,União da Vitória,Iguaçu,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,3688,43627118,True
+PR,União da Vitória,Iguaçu,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,6331,66000670,True
+PR,União da Vitória,Iguaçu,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,57785,3576,27750747,True
+PR,Porto União,Iguaçu,2026,0.85,EMERGENCIA,Vermelho,Evacuação imediata,36918,2400,25969735,True
+PR,Porto União,Iguaçu,2027,0.867,EMERGENCIA,Vermelho,Evacuação imediata,36918,1941,16814740,True
+PR,Porto União,Iguaçu,2028,0.884,EMERGENCIA,Vermelho,Evacuação imediata,36918,1831,9727447,True
+PR,Porto União,Iguaçu,2029,0.901,EMERGENCIA,Vermelho,Evacuação imediata,36918,3931,25402593,True
+PR,Porto União,Iguaçu,2030,0.918,EMERGENCIA,Vermelho,Evacuação imediata,36918,2718,32772183,True
+PR,Porto União,Iguaçu,2031,0.935,EMERGENCIA,Vermelho,Evacuação imediata,36918,2637,15429365,True
+PR,Porto União,Iguaçu,2032,0.952,EMERGENCIA,Vermelho,Evacuação imediata,36918,4253,44888678,True
+PR,Porto União,Iguaçu,2033,0.969,EMERGENCIA,Vermelho,Evacuação imediata,36918,3693,25365755,True
+PR,Porto União,Iguaçu,2034,0.986,EMERGENCIA,Vermelho,Evacuação imediata,36918,4750,42766437,True
+PR,Porto União,Iguaçu,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,2738,27363747,True
+PR,Porto União,Iguaçu,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,4594,58258946,True
+PR,Porto União,Iguaçu,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,3021,35255341,True
+PR,Porto União,Iguaçu,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,5386,69848476,True
+PR,Porto União,Iguaçu,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,5392,62815775,True
+PR,Porto União,Iguaçu,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,2459,24934687,True
+PR,Porto União,Iguaçu,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,4018,28179434,True
+PR,Porto União,Iguaçu,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,2071,14925512,True
+PR,Porto União,Iguaçu,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,3098,18323213,True
+PR,Porto União,Iguaçu,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,4584,44059249,True
+PR,Porto União,Iguaçu,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,3387,48608089,True
+PR,Porto União,Iguaçu,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,5396,69682609,True
+PR,Porto União,Iguaçu,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,2104,17144800,True
+PR,Porto União,Iguaçu,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,4935,59367748,True
+PR,Porto União,Iguaçu,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,3217,39554490,True
+PR,Porto União,Iguaçu,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,36918,5285,64392442,True
+PR,Curitiba,Iguaçu,2026,0.45,ATENCAO,Amarelo,Intensificar monitoramento,1963726,73642,419162425,False
+PR,Curitiba,Iguaçu,2027,0.459,ATENCAO,Amarelo,Intensificar monitoramento,1963726,65139,911699919,False
+PR,Curitiba,Iguaçu,2028,0.468,ATENCAO,Amarelo,Intensificar monitoramento,1963726,81078,814528567,True
+PR,Curitiba,Iguaçu,2029,0.477,ATENCAO,Amarelo,Intensificar monitoramento,1963726,86612,867897956,True
+PR,Curitiba,Iguaçu,2030,0.486,ATENCAO,Amarelo,Intensificar monitoramento,1963726,84038,621987779,True
+PR,Curitiba,Iguaçu,2031,0.495,ATENCAO,Amarelo,Intensificar monitoramento,1963726,101139,743520298,False
+PR,Curitiba,Iguaçu,2032,0.504,ALERTA,Laranja,Preparar evacuação,1963726,68174,755939857,True
+PR,Curitiba,Iguaçu,2033,0.513,ALERTA,Laranja,Preparar evacuação,1963726,53208,710396179,False
+PR,Curitiba,Iguaçu,2034,0.522,ALERTA,Laranja,Preparar evacuação,1963726,95205,575932126,True
+PR,Curitiba,Iguaçu,2035,0.531,ALERTA,Laranja,Preparar evacuação,1963726,116011,1403271926,False
+PR,Curitiba,Iguaçu,2036,0.54,ALERTA,Laranja,Preparar evacuação,1963726,55978,624404649,True
+PR,Curitiba,Iguaçu,2037,0.549,ALERTA,Laranja,Preparar evacuação,1963726,157512,936942320,True
+PR,Curitiba,Iguaçu,2038,0.558,ALERTA,Laranja,Preparar evacuação,1963726,57112,303490213,False
+PR,Curitiba,Iguaçu,2039,0.567,ALERTA,Laranja,Preparar evacuação,1963726,58887,572780632,False
+PR,Curitiba,Iguaçu,2040,0.576,ALERTA,Laranja,Preparar evacuação,1963726,77000,702192180,False
+PR,Curitiba,Iguaçu,2041,0.585,ALERTA,Laranja,Preparar evacuação,1963726,100300,1034480556,False
+PR,Curitiba,Iguaçu,2042,0.594,ALERTA,Laranja,Preparar evacuação,1963726,115654,914905445,False
+PR,Curitiba,Iguaçu,2043,0.603,ALERTA,Laranja,Preparar evacuação,1963726,147851,1087254938,True
+PR,Curitiba,Iguaçu,2044,0.612,ALERTA,Laranja,Preparar evacuação,1963726,132109,798402159,True
+PR,Curitiba,Iguaçu,2045,0.621,ALERTA,Laranja,Preparar evacuação,1963726,81489,883789606,False
+PR,Curitiba,Iguaçu,2046,0.63,ALERTA,Laranja,Preparar evacuação,1963726,79176,1126723816,False
+PR,Curitiba,Iguaçu,2047,0.639,ALERTA,Laranja,Preparar evacuação,1963726,168166,1776207697,False
+PR,Curitiba,Iguaçu,2048,0.648,ALERTA,Laranja,Preparar evacuação,1963726,71453,1051726503,False
+PR,Curitiba,Iguaçu,2049,0.657,ALERTA,Laranja,Preparar evacuação,1963726,75574,615924976,False
+PR,Curitiba,Iguaçu,2050,0.666,ALERTA,Laranja,Preparar evacuação,1963726,128265,1717048367,True
+PR,São José dos Pinhais,Iguaçu,2026,0.55,ALERTA,Laranja,Preparar evacuação,329058,23296,135827922,False
+PR,São José dos Pinhais,Iguaçu,2027,0.561,ALERTA,Laranja,Preparar evacuação,329058,11911,94997835,False
+PR,São José dos Pinhais,Iguaçu,2028,0.572,ALERTA,Laranja,Preparar evacuação,329058,24288,294632499,False
+PR,São José dos Pinhais,Iguaçu,2029,0.583,ALERTA,Laranja,Preparar evacuação,329058,17192,121352173,True
+PR,São José dos Pinhais,Iguaçu,2030,0.594,ALERTA,Laranja,Preparar evacuação,329058,17041,253723588,True
+PR,São José dos Pinhais,Iguaçu,2031,0.605,ALERTA,Laranja,Preparar evacuação,329058,13331,136688025,True
+PR,São José dos Pinhais,Iguaçu,2032,0.616,ALERTA,Laranja,Preparar evacuação,329058,14407,161444071,False
+PR,São José dos Pinhais,Iguaçu,2033,0.627,ALERTA,Laranja,Preparar evacuação,329058,24051,252568504,True
+PR,São José dos Pinhais,Iguaçu,2034,0.638,ALERTA,Laranja,Preparar evacuação,329058,27158,203813954,False
+PR,São José dos Pinhais,Iguaçu,2035,0.649,ALERTA,Laranja,Preparar evacuação,329058,20170,290552386,True
+PR,São José dos Pinhais,Iguaçu,2036,0.66,ALERTA,Laranja,Preparar evacuação,329058,21594,168851213,False
+PR,São José dos Pinhais,Iguaçu,2037,0.671,ALERTA,Laranja,Preparar evacuação,329058,17511,229709323,False
+PR,São José dos Pinhais,Iguaçu,2038,0.682,ALERTA,Laranja,Preparar evacuação,329058,18357,164748071,True
+PR,São José dos Pinhais,Iguaçu,2039,0.693,ALERTA,Laranja,Preparar evacuação,329058,23442,196402679,False
+PR,São José dos Pinhais,Iguaçu,2040,0.704,EMERGENCIA,Vermelho,Evacuação imediata,329058,14597,217195024,False
+PR,São José dos Pinhais,Iguaçu,2041,0.715,EMERGENCIA,Vermelho,Evacuação imediata,329058,14277,125331401,True
+PR,São José dos Pinhais,Iguaçu,2042,0.726,EMERGENCIA,Vermelho,Evacuação imediata,329058,24335,364942897,True
+PR,São José dos Pinhais,Iguaçu,2043,0.737,EMERGENCIA,Vermelho,Evacuação imediata,329058,24807,195633037,True
+PR,São José dos Pinhais,Iguaçu,2044,0.748,EMERGENCIA,Vermelho,Evacuação imediata,329058,35874,537726381,False
+PR,São José dos Pinhais,Iguaçu,2045,0.759,EMERGENCIA,Vermelho,Evacuação imediata,329058,20156,145826247,True
+PR,São José dos Pinhais,Iguaçu,2046,0.77,EMERGENCIA,Vermelho,Evacuação imediata,329058,15214,197016393,True
+PR,São José dos Pinhais,Iguaçu,2047,0.781,EMERGENCIA,Vermelho,Evacuação imediata,329058,18768,159435969,True
+PR,São José dos Pinhais,Iguaçu,2048,0.792,EMERGENCIA,Vermelho,Evacuação imediata,329058,17850,223186077,True
+PR,São José dos Pinhais,Iguaçu,2049,0.803,EMERGENCIA,Vermelho,Evacuação imediata,329058,39073,385585100,True
+PR,São José dos Pinhais,Iguaçu,2050,0.814,EMERGENCIA,Vermelho,Evacuação imediata,329058,35194,345401633,True
+PR,Antonina,Ribeira,2026,0.75,EMERGENCIA,Vermelho,Evacuação imediata,18976,903,11533164,True
+PR,Antonina,Ribeira,2027,0.765,EMERGENCIA,Vermelho,Evacuação imediata,18976,1236,12496176,True
+PR,Antonina,Ribeira,2028,0.78,EMERGENCIA,Vermelho,Evacuação imediata,18976,1550,21382221,True
+PR,Antonina,Ribeira,2029,0.795,EMERGENCIA,Vermelho,Evacuação imediata,18976,1087,15084842,True
+PR,Antonina,Ribeira,2030,0.81,EMERGENCIA,Vermelho,Evacuação imediata,18976,1319,14127613,True
+PR,Antonina,Ribeira,2031,0.825,EMERGENCIA,Vermelho,Evacuação imediata,18976,1984,19798433,True
+PR,Antonina,Ribeira,2032,0.84,EMERGENCIA,Vermelho,Evacuação imediata,18976,1432,8797886,True
+PR,Antonina,Ribeira,2033,0.855,EMERGENCIA,Vermelho,Evacuação imediata,18976,1222,13457155,True
+PR,Antonina,Ribeira,2034,0.87,EMERGENCIA,Vermelho,Evacuação imediata,18976,1690,19183758,True
+PR,Antonina,Ribeira,2035,0.885,EMERGENCIA,Vermelho,Evacuação imediata,18976,2341,28710138,True
+PR,Antonina,Ribeira,2036,0.9,EMERGENCIA,Vermelho,Evacuação imediata,18976,1347,10201223,True
+PR,Antonina,Ribeira,2037,0.915,EMERGENCIA,Vermelho,Evacuação imediata,18976,2353,34107089,False
+PR,Antonina,Ribeira,2038,0.93,EMERGENCIA,Vermelho,Evacuação imediata,18976,2081,12306085,False
+PR,Antonina,Ribeira,2039,0.945,EMERGENCIA,Vermelho,Evacuação imediata,18976,2271,18288312,True
+PR,Antonina,Ribeira,2040,0.96,EMERGENCIA,Vermelho,Evacuação imediata,18976,1467,20763866,True
+PR,Antonina,Ribeira,2041,0.975,EMERGENCIA,Vermelho,Evacuação imediata,18976,2242,21357214,True
+PR,Antonina,Ribeira,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,1101,11697332,True
+PR,Antonina,Ribeira,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,2164,11912102,True
+PR,Antonina,Ribeira,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,2338,22876120,True
+PR,Antonina,Ribeira,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,2746,15115302,True
+PR,Antonina,Ribeira,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,2431,23087394,True
+PR,Antonina,Ribeira,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,1772,12977279,True
+PR,Antonina,Ribeira,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,1185,17075695,True
+PR,Antonina,Ribeira,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,2366,20741111,True
+PR,Antonina,Ribeira,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,18976,1160,10124477,True
+PR,Morretes,Ribeira,2026,0.78,EMERGENCIA,Vermelho,Evacuação imediata,16381,1019,9466533,False
+PR,Morretes,Ribeira,2027,0.796,EMERGENCIA,Vermelho,Evacuação imediata,16381,1131,14573939,True
+PR,Morretes,Ribeira,2028,0.811,EMERGENCIA,Vermelho,Evacuação imediata,16381,1254,11221541,True
+PR,Morretes,Ribeira,2029,0.827,EMERGENCIA,Vermelho,Evacuação imediata,16381,1046,12946313,True
+PR,Morretes,Ribeira,2030,0.842,EMERGENCIA,Vermelho,Evacuação imediata,16381,976,14236087,True
+PR,Morretes,Ribeira,2031,0.858,EMERGENCIA,Vermelho,Evacuação imediata,16381,982,7587852,True
+PR,Morretes,Ribeira,2032,0.874,EMERGENCIA,Vermelho,Evacuação imediata,16381,785,7147526,True
+PR,Morretes,Ribeira,2033,0.889,EMERGENCIA,Vermelho,Evacuação imediata,16381,866,7174888,True
+PR,Morretes,Ribeira,2034,0.905,EMERGENCIA,Vermelho,Evacuação imediata,16381,1837,18161013,True
+PR,Morretes,Ribeira,2035,0.92,EMERGENCIA,Vermelho,Evacuação imediata,16381,1196,6774394,True
+PR,Morretes,Ribeira,2036,0.936,EMERGENCIA,Vermelho,Evacuação imediata,16381,1110,10844629,True
+PR,Morretes,Ribeira,2037,0.952,EMERGENCIA,Vermelho,Evacuação imediata,16381,2055,24977416,True
+PR,Morretes,Ribeira,2038,0.967,EMERGENCIA,Vermelho,Evacuação imediata,16381,1083,16043350,True
+PR,Morretes,Ribeira,2039,0.983,EMERGENCIA,Vermelho,Evacuação imediata,16381,1746,14280372,True
+PR,Morretes,Ribeira,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,2297,25688066,True
+PR,Morretes,Ribeira,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,1086,10121004,True
+PR,Morretes,Ribeira,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,913,5662483,True
+PR,Morretes,Ribeira,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,1940,15861127,True
+PR,Morretes,Ribeira,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,1237,15525837,True
+PR,Morretes,Ribeira,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,1274,9476394,True
+PR,Morretes,Ribeira,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,2251,19106359,True
+PR,Morretes,Ribeira,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,2396,20428857,True
+PR,Morretes,Ribeira,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,838,9695377,True
+PR,Morretes,Ribeira,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,1901,12358680,True
+PR,Morretes,Ribeira,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,16381,1032,6939680,True
+PR,Guaratuba,Cubatão,2026,0.68,ALERTA,Laranja,Preparar evacuação,37218,3280,25114901,True
+PR,Guaratuba,Cubatão,2027,0.694,ALERTA,Laranja,Preparar evacuação,37218,3011,34064618,False
+PR,Guaratuba,Cubatão,2028,0.707,EMERGENCIA,Vermelho,Evacuação imediata,37218,2874,16909051,True
+PR,Guaratuba,Cubatão,2029,0.721,EMERGENCIA,Vermelho,Evacuação imediata,37218,2743,38628489,False
+PR,Guaratuba,Cubatão,2030,0.734,EMERGENCIA,Vermelho,Evacuação imediata,37218,3243,19585479,False
+PR,Guaratuba,Cubatão,2031,0.748,EMERGENCIA,Vermelho,Evacuação imediata,37218,2612,27977219,True
+PR,Guaratuba,Cubatão,2032,0.762,EMERGENCIA,Vermelho,Evacuação imediata,37218,4082,36158961,False
+PR,Guaratuba,Cubatão,2033,0.775,EMERGENCIA,Vermelho,Evacuação imediata,37218,2776,40200250,True
+PR,Guaratuba,Cubatão,2034,0.789,EMERGENCIA,Vermelho,Evacuação imediata,37218,2348,25888389,True
+PR,Guaratuba,Cubatão,2035,0.802,EMERGENCIA,Vermelho,Evacuação imediata,37218,1556,21539899,True
+PR,Guaratuba,Cubatão,2036,0.816,EMERGENCIA,Vermelho,Evacuação imediata,37218,2356,23765374,True
+PR,Guaratuba,Cubatão,2037,0.83,EMERGENCIA,Vermelho,Evacuação imediata,37218,2522,23419098,True
+PR,Guaratuba,Cubatão,2038,0.843,EMERGENCIA,Vermelho,Evacuação imediata,37218,3818,37890822,True
+PR,Guaratuba,Cubatão,2039,0.857,EMERGENCIA,Vermelho,Evacuação imediata,37218,4651,35287486,True
+PR,Guaratuba,Cubatão,2040,0.87,EMERGENCIA,Vermelho,Evacuação imediata,37218,3147,32200066,False
+PR,Guaratuba,Cubatão,2041,0.884,EMERGENCIA,Vermelho,Evacuação imediata,37218,4522,63080807,True
+PR,Guaratuba,Cubatão,2042,0.898,EMERGENCIA,Vermelho,Evacuação imediata,37218,4037,57509912,True
+PR,Guaratuba,Cubatão,2043,0.911,EMERGENCIA,Vermelho,Evacuação imediata,37218,3123,37003653,True
+PR,Guaratuba,Cubatão,2044,0.925,EMERGENCIA,Vermelho,Evacuação imediata,37218,4949,59380128,True
+PR,Guaratuba,Cubatão,2045,0.938,EMERGENCIA,Vermelho,Evacuação imediata,37218,2441,27511090,True
+PR,Guaratuba,Cubatão,2046,0.952,EMERGENCIA,Vermelho,Evacuação imediata,37218,5014,59953778,True
+PR,Guaratuba,Cubatão,2047,0.966,EMERGENCIA,Vermelho,Evacuação imediata,37218,2608,18323403,True
+PR,Guaratuba,Cubatão,2048,0.979,EMERGENCIA,Vermelho,Evacuação imediata,37218,2070,22368909,True
+PR,Guaratuba,Cubatão,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,37218,4106,35517251,True
+PR,Guaratuba,Cubatão,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,37218,4105,59930267,True
+PR,Rio Negro,Negro,2026,0.72,EMERGENCIA,Vermelho,Evacuação imediata,34302,2658,20757511,True
+PR,Rio Negro,Negro,2027,0.734,EMERGENCIA,Vermelho,Evacuação imediata,34302,1390,20553221,False
+PR,Rio Negro,Negro,2028,0.749,EMERGENCIA,Vermelho,Evacuação imediata,34302,2969,42193766,True
+PR,Rio Negro,Negro,2029,0.763,EMERGENCIA,Vermelho,Evacuação imediata,34302,3226,27164393,False
+PR,Rio Negro,Negro,2030,0.778,EMERGENCIA,Vermelho,Evacuação imediata,34302,2894,15269556,True
+PR,Rio Negro,Negro,2031,0.792,EMERGENCIA,Vermelho,Evacuação imediata,34302,2010,21046125,False
+PR,Rio Negro,Negro,2032,0.806,EMERGENCIA,Vermelho,Evacuação imediata,34302,2737,29534028,True
+PR,Rio Negro,Negro,2033,0.821,EMERGENCIA,Vermelho,Evacuação imediata,34302,3270,32438866,True
+PR,Rio Negro,Negro,2034,0.835,EMERGENCIA,Vermelho,Evacuação imediata,34302,2071,21858460,True
+PR,Rio Negro,Negro,2035,0.85,EMERGENCIA,Vermelho,Evacuação imediata,34302,3792,55841578,True
+PR,Rio Negro,Negro,2036,0.864,EMERGENCIA,Vermelho,Evacuação imediata,34302,4328,52332597,True
+PR,Rio Negro,Negro,2037,0.878,EMERGENCIA,Vermelho,Evacuação imediata,34302,4447,32986959,False
+PR,Rio Negro,Negro,2038,0.893,EMERGENCIA,Vermelho,Evacuação imediata,34302,4181,34884691,True
+PR,Rio Negro,Negro,2039,0.907,EMERGENCIA,Vermelho,Evacuação imediata,34302,4348,62198330,True
+PR,Rio Negro,Negro,2040,0.922,EMERGENCIA,Vermelho,Evacuação imediata,34302,3132,46830286,False
+PR,Rio Negro,Negro,2041,0.936,EMERGENCIA,Vermelho,Evacuação imediata,34302,1889,25823481,True
+PR,Rio Negro,Negro,2042,0.95,EMERGENCIA,Vermelho,Evacuação imediata,34302,2074,13526067,True
+PR,Rio Negro,Negro,2043,0.965,EMERGENCIA,Vermelho,Evacuação imediata,34302,4240,25184662,True
+PR,Rio Negro,Negro,2044,0.979,EMERGENCIA,Vermelho,Evacuação imediata,34302,3474,41943651,True
+PR,Rio Negro,Negro,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,34302,3260,19006653,True
+PR,Rio Negro,Negro,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,34302,2409,27016575,True
+PR,Rio Negro,Negro,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,34302,5067,69447097,True
+PR,Rio Negro,Negro,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,34302,3247,45319139,True
+PR,Rio Negro,Negro,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,34302,2410,35809692,True
+PR,Rio Negro,Negro,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,34302,1829,17400950,True
+PR,Lapa,Iguaçu,2026,0.58,ALERTA,Laranja,Preparar evacuação,48120,3875,57273259,True
+PR,Lapa,Iguaçu,2027,0.592,ALERTA,Laranja,Preparar evacuação,48120,2004,24919235,True
+PR,Lapa,Iguaçu,2028,0.603,ALERTA,Laranja,Preparar evacuação,48120,2945,28936382,True
+PR,Lapa,Iguaçu,2029,0.615,ALERTA,Laranja,Preparar evacuação,48120,4143,28721642,False
+PR,Lapa,Iguaçu,2030,0.626,ALERTA,Laranja,Preparar evacuação,48120,2896,37273644,True
+PR,Lapa,Iguaçu,2031,0.638,ALERTA,Laranja,Preparar evacuação,48120,3066,23379696,False
+PR,Lapa,Iguaçu,2032,0.65,ALERTA,Laranja,Preparar evacuação,48120,2306,25553460,True
+PR,Lapa,Iguaçu,2033,0.661,ALERTA,Laranja,Preparar evacuação,48120,4198,42381170,True
+PR,Lapa,Iguaçu,2034,0.673,ALERTA,Laranja,Preparar evacuação,48120,4840,62924391,True
+PR,Lapa,Iguaçu,2035,0.684,ALERTA,Laranja,Preparar evacuação,48120,4410,62661053,True
+PR,Lapa,Iguaçu,2036,0.696,ALERTA,Laranja,Preparar evacuação,48120,2474,24911464,True
+PR,Lapa,Iguaçu,2037,0.708,EMERGENCIA,Vermelho,Evacuação imediata,48120,3296,46698313,False
+PR,Lapa,Iguaçu,2038,0.719,EMERGENCIA,Vermelho,Evacuação imediata,48120,4218,58613334,True
+PR,Lapa,Iguaçu,2039,0.731,EMERGENCIA,Vermelho,Evacuação imediata,48120,2624,16882500,True
+PR,Lapa,Iguaçu,2040,0.742,EMERGENCIA,Vermelho,Evacuação imediata,48120,5299,47539881,False
+PR,Lapa,Iguaçu,2041,0.754,EMERGENCIA,Vermelho,Evacuação imediata,48120,3278,43207897,True
+PR,Lapa,Iguaçu,2042,0.766,EMERGENCIA,Vermelho,Evacuação imediata,48120,5239,51661336,True
+PR,Lapa,Iguaçu,2043,0.777,EMERGENCIA,Vermelho,Evacuação imediata,48120,1916,15196780,True
+PR,Lapa,Iguaçu,2044,0.789,EMERGENCIA,Vermelho,Evacuação imediata,48120,4741,65306601,True
+PR,Lapa,Iguaçu,2045,0.8,EMERGENCIA,Vermelho,Evacuação imediata,48120,2011,13870622,True
+PR,Lapa,Iguaçu,2046,0.812,EMERGENCIA,Vermelho,Evacuação imediata,48120,4331,52361597,True
+PR,Lapa,Iguaçu,2047,0.824,EMERGENCIA,Vermelho,Evacuação imediata,48120,5644,46156820,True
+PR,Lapa,Iguaçu,2048,0.835,EMERGENCIA,Vermelho,Evacuação imediata,48120,4478,23684549,True
+PR,Lapa,Iguaçu,2049,0.847,EMERGENCIA,Vermelho,Evacuação imediata,48120,3986,42074923,False
+PR,Lapa,Iguaçu,2050,0.858,EMERGENCIA,Vermelho,Evacuação imediata,48120,5215,53270740,True
+PR,Araucária,Iguaçu,2026,0.52,ALERTA,Laranja,Preparar evacuação,144287,9299,59884343,True
+PR,Araucária,Iguaçu,2027,0.53,ALERTA,Laranja,Preparar evacuação,144287,4144,50781618,False
+PR,Araucária,Iguaçu,2028,0.541,ALERTA,Laranja,Preparar evacuação,144287,11305,125176347,True
+PR,Araucária,Iguaçu,2029,0.551,ALERTA,Laranja,Preparar evacuação,144287,11026,88762702,False
+PR,Araucária,Iguaçu,2030,0.562,ALERTA,Laranja,Preparar evacuação,144287,4828,63214692,False
+PR,Araucária,Iguaçu,2031,0.572,ALERTA,Laranja,Preparar evacuação,144287,12305,175509982,True
+PR,Araucária,Iguaçu,2032,0.582,ALERTA,Laranja,Preparar evacuação,144287,9881,101582986,True
+PR,Araucária,Iguaçu,2033,0.593,ALERTA,Laranja,Preparar evacuação,144287,5124,63339613,True
+PR,Araucária,Iguaçu,2034,0.603,ALERTA,Laranja,Preparar evacuação,144287,11890,149818757,False
+PR,Araucária,Iguaçu,2035,0.614,ALERTA,Laranja,Preparar evacuação,144287,5173,47481427,False
+PR,Araucária,Iguaçu,2036,0.624,ALERTA,Laranja,Preparar evacuação,144287,8743,57471004,True
+PR,Araucária,Iguaçu,2037,0.634,ALERTA,Laranja,Preparar evacuação,144287,10744,71748712,True
+PR,Araucária,Iguaçu,2038,0.645,ALERTA,Laranja,Preparar evacuação,144287,5500,64717798,False
+PR,Araucária,Iguaçu,2039,0.655,ALERTA,Laranja,Preparar evacuação,144287,6720,84463361,True
+PR,Araucária,Iguaçu,2040,0.666,ALERTA,Laranja,Preparar evacuação,144287,9455,127348503,True
+PR,Araucária,Iguaçu,2041,0.676,ALERTA,Laranja,Preparar evacuação,144287,13002,151532433,True
+PR,Araucária,Iguaçu,2042,0.686,ALERTA,Laranja,Preparar evacuação,144287,12843,65161235,True
+PR,Araucária,Iguaçu,2043,0.697,ALERTA,Laranja,Preparar evacuação,144287,7766,52554266,True
+PR,Araucária,Iguaçu,2044,0.707,EMERGENCIA,Vermelho,Evacuação imediata,144287,10759,141457203,True
+PR,Araucária,Iguaçu,2045,0.718,EMERGENCIA,Vermelho,Evacuação imediata,144287,7084,73679640,True
+PR,Araucária,Iguaçu,2046,0.728,EMERGENCIA,Vermelho,Evacuação imediata,144287,13286,74774068,False
+PR,Araucária,Iguaçu,2047,0.738,EMERGENCIA,Vermelho,Evacuação imediata,144287,12609,98740489,False
+PR,Araucária,Iguaçu,2048,0.749,EMERGENCIA,Vermelho,Evacuação imediata,144287,9191,76196412,False
+PR,Araucária,Iguaçu,2049,0.759,EMERGENCIA,Vermelho,Evacuação imediata,144287,9949,58553504,True
+PR,Araucária,Iguaçu,2050,0.77,EMERGENCIA,Vermelho,Evacuação imediata,144287,10852,107984311,True
+RS,Porto Alegre,Guaíba,2026,0.82,EMERGENCIA,Vermelho,Evacuação imediata,1492530,82952,868282844,False
+RS,Porto Alegre,Guaíba,2027,0.836,EMERGENCIA,Vermelho,Evacuação imediata,1492530,127983,1291994755,True
+RS,Porto Alegre,Guaíba,2028,0.853,EMERGENCIA,Vermelho,Evacuação imediata,1492530,159988,2328894172,True
+RS,Porto Alegre,Guaíba,2029,0.869,EMERGENCIA,Vermelho,Evacuação imediata,1492530,151949,2242198328,True
+RS,Porto Alegre,Guaíba,2030,0.886,EMERGENCIA,Vermelho,Evacuação imediata,1492530,100284,509342767,True
+RS,Porto Alegre,Guaíba,2031,0.902,EMERGENCIA,Vermelho,Evacuação imediata,1492530,133545,1481401906,True
+RS,Porto Alegre,Guaíba,2032,0.918,EMERGENCIA,Vermelho,Evacuação imediata,1492530,140574,1683408833,False
+RS,Porto Alegre,Guaíba,2033,0.935,EMERGENCIA,Vermelho,Evacuação imediata,1492530,96764,1419494523,True
+RS,Porto Alegre,Guaíba,2034,0.951,EMERGENCIA,Vermelho,Evacuação imediata,1492530,179277,2026952313,True
+RS,Porto Alegre,Guaíba,2035,0.968,EMERGENCIA,Vermelho,Evacuação imediata,1492530,112913,687585697,True
+RS,Porto Alegre,Guaíba,2036,0.984,EMERGENCIA,Vermelho,Evacuação imediata,1492530,153667,1848318289,True
+RS,Porto Alegre,Guaíba,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,210800,2051494610,True
+RS,Porto Alegre,Guaíba,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,76291,411727095,True
+RS,Porto Alegre,Guaíba,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,89959,1329117694,True
+RS,Porto Alegre,Guaíba,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,119168,1491321338,True
+RS,Porto Alegre,Guaíba,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,79748,1123267893,True
+RS,Porto Alegre,Guaíba,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,169922,876157080,True
+RS,Porto Alegre,Guaíba,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,188917,1722402804,True
+RS,Porto Alegre,Guaíba,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,221384,3298542098,True
+RS,Porto Alegre,Guaíba,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,159846,1015645111,True
+RS,Porto Alegre,Guaíba,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,100491,1459440065,True
+RS,Porto Alegre,Guaíba,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,82477,880656002,True
+RS,Porto Alegre,Guaíba,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,140896,1643800013,True
+RS,Porto Alegre,Guaíba,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,154808,991591844,True
+RS,Porto Alegre,Guaíba,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,1492530,132229,708547408,True
+RS,Canoas,Gravataí,2026,0.8,EMERGENCIA,Vermelho,Evacuação imediata,351292,34252,350833720,True
+RS,Canoas,Gravataí,2027,0.816,EMERGENCIA,Vermelho,Evacuação imediata,351292,31144,305623098,True
+RS,Canoas,Gravataí,2028,0.832,EMERGENCIA,Vermelho,Evacuação imediata,351292,41998,350280956,True
+RS,Canoas,Gravataí,2029,0.848,EMERGENCIA,Vermelho,Evacuação imediata,351292,27343,308654986,False
+RS,Canoas,Gravataí,2030,0.864,EMERGENCIA,Vermelho,Evacuação imediata,351292,30867,426974836,True
+RS,Canoas,Gravataí,2031,0.88,EMERGENCIA,Vermelho,Evacuação imediata,351292,20716,216848961,True
+RS,Canoas,Gravataí,2032,0.896,EMERGENCIA,Vermelho,Evacuação imediata,351292,33639,241487516,True
+RS,Canoas,Gravataí,2033,0.912,EMERGENCIA,Vermelho,Evacuação imediata,351292,34348,228597090,True
+RS,Canoas,Gravataí,2034,0.928,EMERGENCIA,Vermelho,Evacuação imediata,351292,47981,503782308,True
+RS,Canoas,Gravataí,2035,0.944,EMERGENCIA,Vermelho,Evacuação imediata,351292,23130,169121903,False
+RS,Canoas,Gravataí,2036,0.96,EMERGENCIA,Vermelho,Evacuação imediata,351292,32090,344898727,True
+RS,Canoas,Gravataí,2037,0.976,EMERGENCIA,Vermelho,Evacuação imediata,351292,34300,427328089,True
+RS,Canoas,Gravataí,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,38840,345715182,True
+RS,Canoas,Gravataí,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,30524,180502922,True
+RS,Canoas,Gravataí,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,32096,202416270,True
+RS,Canoas,Gravataí,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,44642,485303277,True
+RS,Canoas,Gravataí,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,26619,198233217,True
+RS,Canoas,Gravataí,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,32577,271564868,True
+RS,Canoas,Gravataí,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,40569,501820665,True
+RS,Canoas,Gravataí,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,45748,299600940,True
+RS,Canoas,Gravataí,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,19150,257429109,True
+RS,Canoas,Gravataí,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,28835,176052308,True
+RS,Canoas,Gravataí,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,46935,597378434,True
+RS,Canoas,Gravataí,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,35924,334570736,True
+RS,Canoas,Gravataí,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,351292,30851,415527220,True
+RS,São Leopoldo,Sinos,2026,0.85,EMERGENCIA,Vermelho,Evacuação imediata,238648,20742,174726319,True
+RS,São Leopoldo,Sinos,2027,0.867,EMERGENCIA,Vermelho,Evacuação imediata,238648,16745,191995011,False
+RS,São Leopoldo,Sinos,2028,0.884,EMERGENCIA,Vermelho,Evacuação imediata,238648,16512,170408121,True
+RS,São Leopoldo,Sinos,2029,0.901,EMERGENCIA,Vermelho,Evacuação imediata,238648,31078,376918200,True
+RS,São Leopoldo,Sinos,2030,0.918,EMERGENCIA,Vermelho,Evacuação imediata,238648,29615,338182270,True
+RS,São Leopoldo,Sinos,2031,0.935,EMERGENCIA,Vermelho,Evacuação imediata,238648,28845,407511967,True
+RS,São Leopoldo,Sinos,2032,0.952,EMERGENCIA,Vermelho,Evacuação imediata,238648,29866,444246358,True
+RS,São Leopoldo,Sinos,2033,0.969,EMERGENCIA,Vermelho,Evacuação imediata,238648,22108,291348133,True
+RS,São Leopoldo,Sinos,2034,0.986,EMERGENCIA,Vermelho,Evacuação imediata,238648,28733,219896692,True
+RS,São Leopoldo,Sinos,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,23969,270098071,True
+RS,São Leopoldo,Sinos,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,24646,356147506,True
+RS,São Leopoldo,Sinos,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,22881,148454166,True
+RS,São Leopoldo,Sinos,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,24068,289018251,True
+RS,São Leopoldo,Sinos,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,16404,105236642,True
+RS,São Leopoldo,Sinos,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,18813,261611652,True
+RS,São Leopoldo,Sinos,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,14086,123661652,True
+RS,São Leopoldo,Sinos,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,23913,187428929,True
+RS,São Leopoldo,Sinos,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,27151,303563315,True
+RS,São Leopoldo,Sinos,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,18547,208605812,True
+RS,São Leopoldo,Sinos,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,30764,282664947,True
+RS,São Leopoldo,Sinos,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,28757,414934032,True
+RS,São Leopoldo,Sinos,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,30118,310340352,True
+RS,São Leopoldo,Sinos,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,17654,207505112,True
+RS,São Leopoldo,Sinos,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,20599,292455327,True
+RS,São Leopoldo,Sinos,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,238648,23745,261748869,True
+RS,Novo Hamburgo,Sinos,2026,0.78,EMERGENCIA,Vermelho,Evacuação imediata,246452,14115,118881286,True
+RS,Novo Hamburgo,Sinos,2027,0.796,EMERGENCIA,Vermelho,Evacuação imediata,246452,22113,124356087,True
+RS,Novo Hamburgo,Sinos,2028,0.811,EMERGENCIA,Vermelho,Evacuação imediata,246452,12663,141897060,True
+RS,Novo Hamburgo,Sinos,2029,0.827,EMERGENCIA,Vermelho,Evacuação imediata,246452,17335,208059866,True
+RS,Novo Hamburgo,Sinos,2030,0.842,EMERGENCIA,Vermelho,Evacuação imediata,246452,17123,96985687,True
+RS,Novo Hamburgo,Sinos,2031,0.858,EMERGENCIA,Vermelho,Evacuação imediata,246452,28446,291743943,True
+RS,Novo Hamburgo,Sinos,2032,0.874,EMERGENCIA,Vermelho,Evacuação imediata,246452,20154,256843546,True
+RS,Novo Hamburgo,Sinos,2033,0.889,EMERGENCIA,Vermelho,Evacuação imediata,246452,19707,184740316,True
+RS,Novo Hamburgo,Sinos,2034,0.905,EMERGENCIA,Vermelho,Evacuação imediata,246452,31948,319089684,True
+RS,Novo Hamburgo,Sinos,2035,0.92,EMERGENCIA,Vermelho,Evacuação imediata,246452,12651,82100884,True
+RS,Novo Hamburgo,Sinos,2036,0.936,EMERGENCIA,Vermelho,Evacuação imediata,246452,22660,126748716,True
+RS,Novo Hamburgo,Sinos,2037,0.952,EMERGENCIA,Vermelho,Evacuação imediata,246452,17339,179729083,True
+RS,Novo Hamburgo,Sinos,2038,0.967,EMERGENCIA,Vermelho,Evacuação imediata,246452,26140,323101250,True
+RS,Novo Hamburgo,Sinos,2039,0.983,EMERGENCIA,Vermelho,Evacuação imediata,246452,25049,158224284,True
+RS,Novo Hamburgo,Sinos,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,27765,159218343,True
+RS,Novo Hamburgo,Sinos,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,31125,243465947,True
+RS,Novo Hamburgo,Sinos,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,15770,236094416,True
+RS,Novo Hamburgo,Sinos,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,15544,161837793,True
+RS,Novo Hamburgo,Sinos,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,36442,216062926,True
+RS,Novo Hamburgo,Sinos,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,18071,151774767,True
+RS,Novo Hamburgo,Sinos,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,22897,114948071,True
+RS,Novo Hamburgo,Sinos,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,33585,368382870,True
+RS,Novo Hamburgo,Sinos,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,22387,132935346,True
+RS,Novo Hamburgo,Sinos,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,18177,92205674,True
+RS,Novo Hamburgo,Sinos,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,246452,16006,91007714,True
+RS,Lajeado,Taquari,2026,0.88,EMERGENCIA,Vermelho,Evacuação imediata,85033,4663,52181525,True
+RS,Lajeado,Taquari,2027,0.898,EMERGENCIA,Vermelho,Evacuação imediata,85033,5711,34154570,True
+RS,Lajeado,Taquari,2028,0.915,EMERGENCIA,Vermelho,Evacuação imediata,85033,10707,149159445,True
+RS,Lajeado,Taquari,2029,0.933,EMERGENCIA,Vermelho,Evacuação imediata,85033,10496,83098683,True
+RS,Lajeado,Taquari,2030,0.95,EMERGENCIA,Vermelho,Evacuação imediata,85033,6487,56040810,True
+RS,Lajeado,Taquari,2031,0.968,EMERGENCIA,Vermelho,Evacuação imediata,85033,8309,91199186,True
+RS,Lajeado,Taquari,2032,0.986,EMERGENCIA,Vermelho,Evacuação imediata,85033,5673,55652444,True
+RS,Lajeado,Taquari,2033,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,5988,71975490,True
+RS,Lajeado,Taquari,2034,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,11258,96067042,True
+RS,Lajeado,Taquari,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,5846,63927176,True
+RS,Lajeado,Taquari,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,4955,37545872,True
+RS,Lajeado,Taquari,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,9919,101683829,True
+RS,Lajeado,Taquari,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,10219,129319924,True
+RS,Lajeado,Taquari,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,9091,89938935,True
+RS,Lajeado,Taquari,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,8324,88566042,True
+RS,Lajeado,Taquari,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,5538,81868802,True
+RS,Lajeado,Taquari,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,6790,55113576,True
+RS,Lajeado,Taquari,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,10602,134616187,True
+RS,Lajeado,Taquari,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,11548,141423405,True
+RS,Lajeado,Taquari,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,9318,125351567,True
+RS,Lajeado,Taquari,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,5848,68390167,True
+RS,Lajeado,Taquari,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,8001,60099874,True
+RS,Lajeado,Taquari,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,12162,90100557,True
+RS,Lajeado,Taquari,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,5141,50936804,True
+RS,Lajeado,Taquari,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,85033,6304,36530161,True
+RS,Estrela,Taquari,2026,0.9,EMERGENCIA,Vermelho,Evacuação imediata,35478,1891,9543522,True
+RS,Estrela,Taquari,2027,0.918,EMERGENCIA,Vermelho,Evacuação imediata,35478,1902,19204370,True
+RS,Estrela,Taquari,2028,0.936,EMERGENCIA,Vermelho,Evacuação imediata,35478,1939,15902893,True
+RS,Estrela,Taquari,2029,0.954,EMERGENCIA,Vermelho,Evacuação imediata,35478,2176,16433000,True
+RS,Estrela,Taquari,2030,0.972,EMERGENCIA,Vermelho,Evacuação imediata,35478,3360,48257424,True
+RS,Estrela,Taquari,2031,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,3561,39783148,True
+RS,Estrela,Taquari,2032,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,3406,26559289,True
+RS,Estrela,Taquari,2033,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4153,34139826,True
+RS,Estrela,Taquari,2034,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,5215,40707985,True
+RS,Estrela,Taquari,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,2074,13037546,True
+RS,Estrela,Taquari,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4582,35635783,True
+RS,Estrela,Taquari,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,1916,23837030,True
+RS,Estrela,Taquari,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4712,68263993,True
+RS,Estrela,Taquari,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,2108,21584237,True
+RS,Estrela,Taquari,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,2422,14613363,True
+RS,Estrela,Taquari,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4006,25123675,True
+RS,Estrela,Taquari,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4340,38762398,True
+RS,Estrela,Taquari,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4535,67284446,True
+RS,Estrela,Taquari,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,3925,34462710,True
+RS,Estrela,Taquari,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4161,44344977,True
+RS,Estrela,Taquari,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,2318,29877075,True
+RS,Estrela,Taquari,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4195,33825184,True
+RS,Estrela,Taquari,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,4293,41712701,True
+RS,Estrela,Taquari,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,1831,11326846,True
+RS,Estrela,Taquari,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,35478,2284,12867998,True
+RS,Encantado,Taquari,2026,0.87,EMERGENCIA,Vermelho,Evacuação imediata,22713,1996,26127872,True
+RS,Encantado,Taquari,2027,0.887,EMERGENCIA,Vermelho,Evacuação imediata,22713,1796,10193596,False
+RS,Encantado,Taquari,2028,0.905,EMERGENCIA,Vermelho,Evacuação imediata,22713,1178,12059262,True
+RS,Encantado,Taquari,2029,0.922,EMERGENCIA,Vermelho,Evacuação imediata,22713,2853,16297612,True
+RS,Encantado,Taquari,2030,0.94,EMERGENCIA,Vermelho,Evacuação imediata,22713,1645,23245401,True
+RS,Encantado,Taquari,2031,0.957,EMERGENCIA,Vermelho,Evacuação imediata,22713,1858,25520924,True
+RS,Encantado,Taquari,2032,0.974,EMERGENCIA,Vermelho,Evacuação imediata,22713,2198,12978652,True
+RS,Encantado,Taquari,2033,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2102,20859179,True
+RS,Encantado,Taquari,2034,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,1615,14022806,True
+RS,Encantado,Taquari,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,3094,41720143,True
+RS,Encantado,Taquari,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2812,15461340,True
+RS,Encantado,Taquari,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,1511,12377769,True
+RS,Encantado,Taquari,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,1465,9890980,True
+RS,Encantado,Taquari,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2908,41161211,True
+RS,Encantado,Taquari,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2315,15445588,True
+RS,Encantado,Taquari,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2262,29073147,True
+RS,Encantado,Taquari,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2155,11740405,True
+RS,Encantado,Taquari,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2266,16399881,True
+RS,Encantado,Taquari,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,1668,11304238,True
+RS,Encantado,Taquari,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,1393,19512335,True
+RS,Encantado,Taquari,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,1416,12337386,True
+RS,Encantado,Taquari,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,3033,31481838,True
+RS,Encantado,Taquari,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2461,31226030,True
+RS,Encantado,Taquari,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2445,28755461,True
+RS,Encantado,Taquari,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,22713,2044,21508032,True
+RS,Montenegro,Caí,2026,0.75,EMERGENCIA,Vermelho,Evacuação imediata,67163,4259,37997554,True
+RS,Montenegro,Caí,2027,0.765,EMERGENCIA,Vermelho,Evacuação imediata,67163,6703,34370662,True
+RS,Montenegro,Caí,2028,0.78,EMERGENCIA,Vermelho,Evacuação imediata,67163,4553,48203829,True
+RS,Montenegro,Caí,2029,0.795,EMERGENCIA,Vermelho,Evacuação imediata,67163,7911,93362401,True
+RS,Montenegro,Caí,2030,0.81,EMERGENCIA,Vermelho,Evacuação imediata,67163,3829,32495150,True
+RS,Montenegro,Caí,2031,0.825,EMERGENCIA,Vermelho,Evacuação imediata,67163,6794,94314419,True
+RS,Montenegro,Caí,2032,0.84,EMERGENCIA,Vermelho,Evacuação imediata,67163,8365,87140071,True
+RS,Montenegro,Caí,2033,0.855,EMERGENCIA,Vermelho,Evacuação imediata,67163,4910,27711690,True
+RS,Montenegro,Caí,2034,0.87,EMERGENCIA,Vermelho,Evacuação imediata,67163,7736,52969385,True
+RS,Montenegro,Caí,2035,0.885,EMERGENCIA,Vermelho,Evacuação imediata,67163,3973,42575277,True
+RS,Montenegro,Caí,2036,0.9,EMERGENCIA,Vermelho,Evacuação imediata,67163,8970,53486522,True
+RS,Montenegro,Caí,2037,0.915,EMERGENCIA,Vermelho,Evacuação imediata,67163,3328,22498417,True
+RS,Montenegro,Caí,2038,0.93,EMERGENCIA,Vermelho,Evacuação imediata,67163,6165,68266933,True
+RS,Montenegro,Caí,2039,0.945,EMERGENCIA,Vermelho,Evacuação imediata,67163,4004,40367210,True
+RS,Montenegro,Caí,2040,0.96,EMERGENCIA,Vermelho,Evacuação imediata,67163,5326,41059943,True
+RS,Montenegro,Caí,2041,0.975,EMERGENCIA,Vermelho,Evacuação imediata,67163,9138,71865277,True
+RS,Montenegro,Caí,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,6186,51242293,True
+RS,Montenegro,Caí,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,7582,68681166,True
+RS,Montenegro,Caí,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,3894,29387716,True
+RS,Montenegro,Caí,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,9388,72074025,True
+RS,Montenegro,Caí,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,6656,50233061,True
+RS,Montenegro,Caí,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,5660,31337957,True
+RS,Montenegro,Caí,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,5745,37492801,True
+RS,Montenegro,Caí,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,4069,23389092,True
+RS,Montenegro,Caí,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,67163,7956,65336867,True
+RS,Eldorado do Sul,Guaíba,2026,0.92,EMERGENCIA,Vermelho,Evacuação imediata,41580,2630,14857924,True
+RS,Eldorado do Sul,Guaíba,2027,0.938,EMERGENCIA,Vermelho,Evacuação imediata,41580,2935,42722525,True
+RS,Eldorado do Sul,Guaíba,2028,0.957,EMERGENCIA,Vermelho,Evacuação imediata,41580,3722,26202854,True
+RS,Eldorado do Sul,Guaíba,2029,0.975,EMERGENCIA,Vermelho,Evacuação imediata,41580,4758,40528448,True
+RS,Eldorado do Sul,Guaíba,2030,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,4081,60934400,True
+RS,Eldorado do Sul,Guaíba,2031,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,3313,48935095,True
+RS,Eldorado do Sul,Guaíba,2032,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,4008,48569063,True
+RS,Eldorado do Sul,Guaíba,2033,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,2272,18571232,True
+RS,Eldorado do Sul,Guaíba,2034,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,3326,26473002,True
+RS,Eldorado do Sul,Guaíba,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,2113,20451771,True
+RS,Eldorado do Sul,Guaíba,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,2455,34615608,True
+RS,Eldorado do Sul,Guaíba,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,2645,20088554,True
+RS,Eldorado do Sul,Guaíba,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,5631,50740716,True
+RS,Eldorado do Sul,Guaíba,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,4778,55019772,True
+RS,Eldorado do Sul,Guaíba,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,2807,36970099,True
+RS,Eldorado do Sul,Guaíba,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,4760,41916639,True
+RS,Eldorado do Sul,Guaíba,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,3302,36117290,True
+RS,Eldorado do Sul,Guaíba,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,3664,19232826,True
+RS,Eldorado do Sul,Guaíba,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,5552,31746224,True
+RS,Eldorado do Sul,Guaíba,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,3436,51106099,True
+RS,Eldorado do Sul,Guaíba,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,3154,20714286,True
+RS,Eldorado do Sul,Guaíba,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,2229,15574987,True
+RS,Eldorado do Sul,Guaíba,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,4198,27723885,True
+RS,Eldorado do Sul,Guaíba,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,2259,16551641,True
+RS,Eldorado do Sul,Guaíba,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,41580,5723,81542566,True
+RS,Guaíba,Guaíba,2026,0.85,EMERGENCIA,Vermelho,Evacuação imediata,99186,10716,137920655,True
+RS,Guaíba,Guaíba,2027,0.867,EMERGENCIA,Vermelho,Evacuação imediata,99186,10966,106847340,True
+RS,Guaíba,Guaíba,2028,0.884,EMERGENCIA,Vermelho,Evacuação imediata,99186,8967,94545266,True
+RS,Guaíba,Guaíba,2029,0.901,EMERGENCIA,Vermelho,Evacuação imediata,99186,10306,129211480,True
+RS,Guaíba,Guaíba,2030,0.918,EMERGENCIA,Vermelho,Evacuação imediata,99186,10641,76400098,True
+RS,Guaíba,Guaíba,2031,0.935,EMERGENCIA,Vermelho,Evacuação imediata,99186,11701,163088663,True
+RS,Guaíba,Guaíba,2032,0.952,EMERGENCIA,Vermelho,Evacuação imediata,99186,11316,89748833,True
+RS,Guaíba,Guaíba,2033,0.969,EMERGENCIA,Vermelho,Evacuação imediata,99186,11148,148481970,True
+RS,Guaíba,Guaíba,2034,0.986,EMERGENCIA,Vermelho,Evacuação imediata,99186,9182,136555094,True
+RS,Guaíba,Guaíba,2035,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,5803,58377497,True
+RS,Guaíba,Guaíba,2036,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,5696,79559169,True
+RS,Guaíba,Guaíba,2037,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,11094,114135529,True
+RS,Guaíba,Guaíba,2038,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,6153,44205460,True
+RS,Guaíba,Guaíba,2039,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,6147,65459586,True
+RS,Guaíba,Guaíba,2040,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,11204,96630246,True
+RS,Guaíba,Guaíba,2041,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,6288,91922837,True
+RS,Guaíba,Guaíba,2042,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,6959,94056996,True
+RS,Guaíba,Guaíba,2043,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,7981,106405951,True
+RS,Guaíba,Guaíba,2044,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,11931,76222690,True
+RS,Guaíba,Guaíba,2045,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,9704,87172338,True
+RS,Guaíba,Guaíba,2046,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,11658,116561023,True
+RS,Guaíba,Guaíba,2047,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,9381,57871493,True
+RS,Guaíba,Guaíba,2048,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,7168,63544958,True
+RS,Guaíba,Guaíba,2049,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,9767,122540936,True
+RS,Guaíba,Guaíba,2050,0.99,EMERGENCIA,Vermelho,Evacuação imediata,99186,6279,35767217,True

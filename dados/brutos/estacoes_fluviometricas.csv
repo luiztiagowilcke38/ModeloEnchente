@@ -1,0 +1,156 @@
+codigo,nome,estado,bacia,latitude,longitude,altitude_m,area_drenagem_km2,ano_inicio,tipo,operadora
+SC0001,Estação Itapocu 1,SC,Itapocu,-28.2517,-50.7349,247.0,9024.2,1995,Fluviométrica com TM,ANA/HIDROWEB
+SC0002,Estação Itajaí-Açu 2,SC,Itajaí-Açu,-26.2944,-53.7712,713.5,15381.9,1978,Fluviométrica com TM,ANA/HIDROWEB
+SC0003,Estação Araranguá 3,SC,Araranguá,-28.6816,-52.1003,660.5,35790.3,2006,Fluviométrica com TM,ANA/HIDROWEB
+SC0004,Estação Itapocu 4,SC,Itapocu,-29.0696,-48.5591,208.1,6218.8,1984,Fluviométrica,ANA/HIDROWEB
+SC0005,Estação Itajaí-Açu 5,SC,Itajaí-Açu,-26.1023,-49.5975,389.5,7230.7,2001,Fluviométrica,ANA/HIDROWEB
+SC0006,Estação Araranguá 6,SC,Araranguá,-26.3916,-49.8997,258.6,3115.2,1972,Fluviométrica,ANA/HIDROWEB
+SC0007,Estação Tubarão 7,SC,Tubarão,-28.7103,-51.0723,103.8,26859.8,1989,Fluviométrica,ANA/HIDROWEB
+SC0008,Estação Itapocu 8,SC,Itapocu,-26.3273,-48.6623,181.1,5046.4,1994,Fluviométrica,ANA/HIDROWEB
+SC0009,Estação Itapocu 9,SC,Itapocu,-28.9985,-51.6057,736.3,5906.3,1982,Fluviométrica,ANA/HIDROWEB
+SC0010,Estação Itapocu 10,SC,Itapocu,-28.3687,-50.9302,392.0,13153.4,1978,Fluviométrica,ANA/HIDROWEB
+SC0011,Estação Cubatão 11,SC,Cubatão,-26.6524,-51.2484,658.5,8164.2,2007,Fluviométrica,ANA/HIDROWEB
+SC0012,Estação Tubarão 12,SC,Tubarão,-27.7218,-51.6392,775.0,26625.0,2007,Fluviométrica,ANA/HIDROWEB
+SC0013,Estação Itapocu 13,SC,Itapocu,-28.6328,-50.8934,448.5,11714.5,2005,Fluviométrica,ANA/HIDROWEB
+SC0014,Estação Itajaí-Açu 14,SC,Itajaí-Açu,-28.0733,-51.2513,143.4,6638.3,1992,Fluviométrica,ANA/HIDROWEB
+SC0015,Estação Cubatão 15,SC,Cubatão,-28.3382,-52.9102,550.9,24789.3,1984,Fluviométrica com TM,ANA/HIDROWEB
+SC0016,Estação Itapocu 16,SC,Itapocu,-27.1019,-50.1222,613.0,13110.6,1986,Fluviométrica,ANA/HIDROWEB
+SC0017,Estação Cubatão 17,SC,Cubatão,-27.2597,-51.7579,534.2,15142.2,2000,Fluviométrica com TM,ANA/HIDROWEB
+SC0018,Estação Araranguá 18,SC,Araranguá,-27.9701,-53.6377,362.9,7195.4,1988,Fluviométrica com TM,ANA/HIDROWEB
+SC0019,Estação Cubatão 19,SC,Cubatão,-27.3082,-51.2564,347.8,10541.6,2001,Fluviométrica com TM,ANA/HIDROWEB
+SC0020,Estação Cubatão 20,SC,Cubatão,-27.4955,-49.7026,760.5,12404.0,1999,Fluviométrica com TM,ANA/HIDROWEB
+SC0021,Estação Itajaí-Açu 21,SC,Itajaí-Açu,-29.0079,-49.9225,180.1,17302.5,1975,Fluviométrica,ANA/HIDROWEB
+SC0022,Estação Tubarão 22,SC,Tubarão,-27.2555,-49.8572,293.6,12058.1,1972,Fluviométrica com TM,ANA/HIDROWEB
+SC0023,Estação Cubatão 23,SC,Cubatão,-27.353,-52.3051,98.5,2666.8,2006,Fluviométrica com TM,ANA/HIDROWEB
+SC0024,Estação Itajaí-Açu 24,SC,Itajaí-Açu,-27.5106,-53.1465,357.7,25474.8,1992,Fluviométrica com TM,ANA/HIDROWEB
+SC0025,Estação Araranguá 25,SC,Araranguá,-27.6704,-49.2275,527.9,18862.5,1973,Fluviométrica com TM,ANA/HIDROWEB
+SC0026,Estação Tubarão 26,SC,Tubarão,-27.7202,-49.8959,705.3,21421.3,1997,Fluviométrica com TM,ANA/HIDROWEB
+SC0027,Estação Itapocu 27,SC,Itapocu,-26.013,-53.2669,706.3,13825.5,1975,Fluviométrica com TM,ANA/HIDROWEB
+SC0028,Estação Itajaí-Açu 28,SC,Itajaí-Açu,-28.9886,-50.6089,685.5,15682.2,1998,Fluviométrica,ANA/HIDROWEB
+SC0029,Estação Cubatão 29,SC,Cubatão,-26.0205,-50.2864,654.0,13326.8,2007,Fluviométrica,ANA/HIDROWEB
+SC0030,Estação Cubatão 30,SC,Cubatão,-27.2231,-51.982,348.7,36067.2,1980,Fluviométrica com TM,ANA/HIDROWEB
+SC0031,Estação Tubarão 31,SC,Tubarão,-28.1316,-50.5507,288.7,3102.1,1977,Fluviométrica,ANA/HIDROWEB
+SC0032,Estação Cubatão 32,SC,Cubatão,-28.0072,-50.815,567.8,15837.2,1978,Fluviométrica,ANA/HIDROWEB
+SC0033,Estação Tubarão 33,SC,Tubarão,-26.9635,-53.6996,517.8,5933.4,2004,Fluviométrica,ANA/HIDROWEB
+SC0034,Estação Araranguá 34,SC,Araranguá,-26.0053,-53.7979,96.5,19926.2,1979,Fluviométrica com TM,ANA/HIDROWEB
+SC0035,Estação Cubatão 35,SC,Cubatão,-27.7471,-50.0955,91.5,23399.1,1975,Fluviométrica,ANA/HIDROWEB
+SC0036,Estação Araranguá 36,SC,Araranguá,-29.0073,-52.1389,290.9,7856.6,1974,Fluviométrica,ANA/HIDROWEB
+SC0037,Estação Cubatão 37,SC,Cubatão,-27.1334,-51.7304,117.4,6253.9,1988,Fluviométrica com TM,ANA/HIDROWEB
+SC0038,Estação Itajaí-Açu 38,SC,Itajaí-Açu,-26.8962,-49.7597,681.7,49744.2,1973,Fluviométrica,ANA/HIDROWEB
+SC0039,Estação Araranguá 39,SC,Araranguá,-27.1642,-52.435,353.4,28775.6,1981,Fluviométrica,ANA/HIDROWEB
+SC0040,Estação Tubarão 40,SC,Tubarão,-27.7814,-50.2707,145.3,15306.9,1984,Fluviométrica,ANA/HIDROWEB
+SC0041,Estação Cubatão 41,SC,Cubatão,-27.3923,-51.2865,689.2,2168.4,2004,Fluviométrica,ANA/HIDROWEB
+SC0042,Estação Araranguá 42,SC,Araranguá,-26.3386,-53.419,457.3,23404.0,1996,Fluviométrica,ANA/HIDROWEB
+SC0043,Estação Cubatão 43,SC,Cubatão,-26.9942,-51.7863,335.3,31486.7,1986,Fluviométrica,ANA/HIDROWEB
+SC0044,Estação Araranguá 44,SC,Araranguá,-27.4698,-50.1847,651.1,3331.1,1993,Fluviométrica com TM,ANA/HIDROWEB
+SC0045,Estação Itajaí-Açu 45,SC,Itajaí-Açu,-28.6715,-52.3292,191.5,8543.1,1987,Fluviométrica com TM,ANA/HIDROWEB
+PR0001,Estação Tibagi 1,PR,Tibagi,-24.4586,-51.4276,375.3,66438.6,1999,Fluviométrica,ANA/HIDROWEB
+PR0002,Estação Ivaí 2,PR,Ivaí,-23.5497,-52.9753,498.1,23329.0,2004,Fluviométrica com TM,ANA/HIDROWEB
+PR0003,Estação Tibagi 3,PR,Tibagi,-25.9697,-52.5782,485.0,57913.1,1981,Fluviométrica,ANA/HIDROWEB
+PR0004,Estação Piquiri 4,PR,Piquiri,-24.2773,-50.5696,489.2,1382.9,2000,Fluviométrica com TM,ANA/HIDROWEB
+PR0005,Estação Ribeira 5,PR,Ribeira,-25.3669,-49.7045,239.5,9015.7,1982,Fluviométrica com TM,ANA/HIDROWEB
+PR0006,Estação Ribeira 6,PR,Ribeira,-26.4335,-54.2465,506.9,19994.3,2009,Fluviométrica com TM,ANA/HIDROWEB
+PR0007,Estação Tibagi 7,PR,Tibagi,-25.9779,-49.2626,455.7,9699.3,1987,Fluviométrica com TM,ANA/HIDROWEB
+PR0008,Estação Ribeira 8,PR,Ribeira,-26.4167,-51.2961,703.4,13155.6,2006,Fluviométrica,ANA/HIDROWEB
+PR0009,Estação Ribeira 9,PR,Ribeira,-22.7574,-48.3621,244.4,4456.5,1996,Fluviométrica,ANA/HIDROWEB
+PR0010,Estação Ribeira 10,PR,Ribeira,-24.952,-48.4594,341.9,14224.8,1995,Fluviométrica,ANA/HIDROWEB
+PR0011,Estação Iguaçu 11,PR,Iguaçu,-26.4753,-52.511,436.0,9925.8,2006,Fluviométrica,ANA/HIDROWEB
+PR0012,Estação Ribeira 12,PR,Ribeira,-24.678,-53.7402,336.7,16409.4,1970,Fluviométrica com TM,ANA/HIDROWEB
+PR0013,Estação Ribeira 13,PR,Ribeira,-23.8928,-52.0515,734.9,80282.0,1995,Fluviométrica com TM,ANA/HIDROWEB
+PR0014,Estação Ribeira 14,PR,Ribeira,-25.6774,-54.1069,284.2,60233.1,1999,Fluviométrica com TM,ANA/HIDROWEB
+PR0015,Estação Tibagi 15,PR,Tibagi,-23.905,-53.5722,232.2,23646.8,2009,Fluviométrica com TM,ANA/HIDROWEB
+PR0016,Estação Iguaçu 16,PR,Iguaçu,-23.6404,-52.7402,309.2,27804.7,1985,Fluviométrica,ANA/HIDROWEB
+PR0017,Estação Ivaí 17,PR,Ivaí,-23.9419,-49.3501,273.1,4683.8,1973,Fluviométrica com TM,ANA/HIDROWEB
+PR0018,Estação Tibagi 18,PR,Tibagi,-25.3262,-49.1595,22.2,19509.9,1989,Fluviométrica com TM,ANA/HIDROWEB
+PR0019,Estação Piquiri 19,PR,Piquiri,-25.4714,-48.279,207.8,16246.0,2000,Fluviométrica,ANA/HIDROWEB
+PR0020,Estação Piquiri 20,PR,Piquiri,-25.9407,-53.649,241.4,13108.8,2000,Fluviométrica com TM,ANA/HIDROWEB
+PR0021,Estação Ivaí 21,PR,Ivaí,-25.5609,-50.0045,243.5,26779.3,2009,Fluviométrica,ANA/HIDROWEB
+PR0022,Estação Piquiri 22,PR,Piquiri,-23.8647,-53.3486,144.6,10001.5,1998,Fluviométrica,ANA/HIDROWEB
+PR0023,Estação Ivaí 23,PR,Ivaí,-22.7722,-53.8134,564.6,10221.0,2005,Fluviométrica com TM,ANA/HIDROWEB
+PR0024,Estação Piquiri 24,PR,Piquiri,-26.2568,-52.9948,626.1,2958.1,1992,Fluviométrica com TM,ANA/HIDROWEB
+PR0025,Estação Ribeira 25,PR,Ribeira,-24.1699,-49.6267,764.4,3907.7,1987,Fluviométrica com TM,ANA/HIDROWEB
+PR0026,Estação Ivaí 26,PR,Ivaí,-23.0621,-51.4584,607.4,7484.7,1974,Fluviométrica,ANA/HIDROWEB
+PR0027,Estação Ivaí 27,PR,Ivaí,-26.0441,-50.6474,253.0,83488.8,1973,Fluviométrica,ANA/HIDROWEB
+PR0028,Estação Piquiri 28,PR,Piquiri,-24.247,-52.1807,42.5,31588.6,1994,Fluviométrica,ANA/HIDROWEB
+PR0029,Estação Ivaí 29,PR,Ivaí,-25.098,-54.1643,241.5,12362.3,2001,Fluviométrica com TM,ANA/HIDROWEB
+PR0030,Estação Tibagi 30,PR,Tibagi,-23.117,-49.3105,343.5,15506.5,1988,Fluviométrica com TM,ANA/HIDROWEB
+PR0031,Estação Ribeira 31,PR,Ribeira,-24.6999,-49.1291,272.2,24870.8,1997,Fluviométrica,ANA/HIDROWEB
+PR0032,Estação Ribeira 32,PR,Ribeira,-23.6913,-53.7841,630.0,26668.0,2007,Fluviométrica com TM,ANA/HIDROWEB
+PR0033,Estação Iguaçu 33,PR,Iguaçu,-26.0516,-48.7374,324.2,3208.4,1994,Fluviométrica com TM,ANA/HIDROWEB
+PR0034,Estação Iguaçu 34,PR,Iguaçu,-23.368,-54.3011,265.7,14403.5,1976,Fluviométrica,ANA/HIDROWEB
+PR0035,Estação Ivaí 35,PR,Ivaí,-25.7879,-49.7579,353.1,6791.8,1992,Fluviométrica,ANA/HIDROWEB
+PR0036,Estação Piquiri 36,PR,Piquiri,-25.457,-54.3636,84.7,12448.2,2000,Fluviométrica com TM,ANA/HIDROWEB
+PR0037,Estação Piquiri 37,PR,Piquiri,-24.7081,-48.4686,595.0,20845.0,1988,Fluviométrica com TM,ANA/HIDROWEB
+PR0038,Estação Ivaí 38,PR,Ivaí,-22.6493,-48.4168,531.6,18084.7,2003,Fluviométrica com TM,ANA/HIDROWEB
+PR0039,Estação Tibagi 39,PR,Tibagi,-23.1341,-54.5704,100.2,9584.7,1970,Fluviométrica com TM,ANA/HIDROWEB
+PR0040,Estação Ivaí 40,PR,Ivaí,-25.0188,-53.9425,532.2,16403.8,1973,Fluviométrica,ANA/HIDROWEB
+PR0041,Estação Piquiri 41,PR,Piquiri,-22.58,-50.0497,366.7,21020.0,1970,Fluviométrica com TM,ANA/HIDROWEB
+PR0042,Estação Tibagi 42,PR,Tibagi,-25.2845,-53.3404,157.3,25413.4,1992,Fluviométrica com TM,ANA/HIDROWEB
+PR0043,Estação Ribeira 43,PR,Ribeira,-23.2698,-53.536,668.8,6827.6,1981,Fluviométrica com TM,ANA/HIDROWEB
+PR0044,Estação Piquiri 44,PR,Piquiri,-22.8978,-48.017,640.2,60940.7,1978,Fluviométrica,ANA/HIDROWEB
+PR0045,Estação Iguaçu 45,PR,Iguaçu,-26.415,-48.7057,68.9,5243.4,1989,Fluviométrica,ANA/HIDROWEB
+PR0046,Estação Piquiri 46,PR,Piquiri,-23.0574,-52.2137,766.5,26914.3,1993,Fluviométrica,ANA/HIDROWEB
+PR0047,Estação Ribeira 47,PR,Ribeira,-26.0346,-50.8923,482.7,19567.2,2005,Fluviométrica com TM,ANA/HIDROWEB
+PR0048,Estação Iguaçu 48,PR,Iguaçu,-23.3208,-52.5186,103.8,36629.6,2006,Fluviométrica com TM,ANA/HIDROWEB
+PR0049,Estação Tibagi 49,PR,Tibagi,-25.327,-48.8235,50.3,6676.2,1995,Fluviométrica com TM,ANA/HIDROWEB
+PR0050,Estação Ivaí 50,PR,Ivaí,-25.9942,-48.7324,481.5,10450.3,1987,Fluviométrica com TM,ANA/HIDROWEB
+PR0051,Estação Ribeira 51,PR,Ribeira,-24.349,-48.0186,493.8,26831.6,2008,Fluviométrica com TM,ANA/HIDROWEB
+PR0052,Estação Ribeira 52,PR,Ribeira,-25.319,-52.9289,672.1,16781.4,1990,Fluviométrica com TM,ANA/HIDROWEB
+RS0001,Estação Taquari 1,RS,Taquari,-28.6352,-57.3137,354.8,43788.9,1976,Fluviométrica,ANA/HIDROWEB
+RS0002,Estação Taquari 2,RS,Taquari,-32.3804,-53.4817,366.2,14395.3,2001,Fluviométrica com TM,ANA/HIDROWEB
+RS0003,Estação Caí 3,RS,Caí,-27.0936,-55.3106,442.8,14185.7,1995,Fluviométrica,ANA/HIDROWEB
+RS0004,Estação Sinos 4,RS,Sinos,-32.4272,-54.6871,424.0,16430.9,1976,Fluviométrica,ANA/HIDROWEB
+RS0005,Estação Sinos 5,RS,Sinos,-28.0888,-51.2415,443.2,250843.4,2009,Fluviométrica,ANA/HIDROWEB
+RS0006,Estação Sinos 6,RS,Sinos,-28.2077,-57.2567,153.0,9063.3,1992,Fluviométrica,ANA/HIDROWEB
+RS0007,Estação Taquari 7,RS,Taquari,-27.6091,-55.9375,230.9,18036.0,1990,Fluviométrica,ANA/HIDROWEB
+RS0008,Estação Gravataí 8,RS,Gravataí,-32.3853,-49.7692,63.4,8703.9,1977,Fluviométrica com TM,ANA/HIDROWEB
+RS0009,Estação Guaíba 9,RS,Guaíba,-29.8538,-50.0946,689.3,7091.5,1982,Fluviométrica com TM,ANA/HIDROWEB
+RS0010,Estação Taquari 10,RS,Taquari,-31.7008,-56.7364,684.7,107044.9,2003,Fluviométrica,ANA/HIDROWEB
+RS0011,Estação Gravataí 11,RS,Gravataí,-31.4025,-50.8342,652.2,37223.2,2007,Fluviométrica,ANA/HIDROWEB
+RS0012,Estação Gravataí 12,RS,Gravataí,-29.5682,-56.4462,112.8,17473.3,1993,Fluviométrica,ANA/HIDROWEB
+RS0013,Estação Taquari 13,RS,Taquari,-28.1835,-50.2533,97.8,24687.0,1990,Fluviométrica com TM,ANA/HIDROWEB
+RS0014,Estação Sinos 14,RS,Sinos,-27.9539,-50.8506,447.6,149344.2,1999,Fluviométrica,ANA/HIDROWEB
+RS0015,Estação Guaíba 15,RS,Guaíba,-32.6191,-52.6371,33.3,47349.5,2005,Fluviométrica,ANA/HIDROWEB
+RS0016,Estação Guaíba 16,RS,Guaíba,-31.9873,-51.554,339.3,24509.8,2002,Fluviométrica,ANA/HIDROWEB
+RS0017,Estação Guaíba 17,RS,Guaíba,-32.5512,-50.4663,711.8,14137.4,1989,Fluviométrica,ANA/HIDROWEB
+RS0018,Estação Taquari 18,RS,Taquari,-30.3413,-53.7251,441.5,10160.4,1976,Fluviométrica com TM,ANA/HIDROWEB
+RS0019,Estação Guaíba 19,RS,Guaíba,-28.6252,-51.2906,549.7,9675.9,1998,Fluviométrica,ANA/HIDROWEB
+RS0020,Estação Guaíba 20,RS,Guaíba,-28.1242,-55.8864,505.5,37540.0,1988,Fluviométrica,ANA/HIDROWEB
+RS0021,Estação Guaíba 21,RS,Guaíba,-28.9604,-57.4212,736.7,59197.7,1993,Fluviométrica com TM,ANA/HIDROWEB
+RS0022,Estação Sinos 22,RS,Sinos,-31.6989,-53.4389,254.5,15080.0,1977,Fluviométrica com TM,ANA/HIDROWEB
+RS0023,Estação Sinos 23,RS,Sinos,-32.7136,-55.5397,375.8,40451.5,1970,Fluviométrica,ANA/HIDROWEB
+RS0024,Estação Guaíba 24,RS,Guaíba,-32.8497,-54.005,128.6,14860.6,1991,Fluviométrica,ANA/HIDROWEB
+RS0025,Estação Gravataí 25,RS,Gravataí,-29.1831,-53.9455,699.5,59382.3,1990,Fluviométrica com TM,ANA/HIDROWEB
+RS0026,Estação Gravataí 26,RS,Gravataí,-28.1496,-52.2545,333.3,45462.9,1989,Fluviométrica com TM,ANA/HIDROWEB
+RS0027,Estação Taquari 27,RS,Taquari,-29.2996,-57.0568,452.7,12085.5,1981,Fluviométrica,ANA/HIDROWEB
+RS0028,Estação Jacuí 28,RS,Jacuí,-29.6657,-52.3211,108.3,46990.2,2004,Fluviométrica com TM,ANA/HIDROWEB
+RS0029,Estação Jacuí 29,RS,Jacuí,-29.5847,-57.4278,692.4,25571.3,1999,Fluviométrica,ANA/HIDROWEB
+RS0030,Estação Caí 30,RS,Caí,-28.7563,-57.0385,510.1,66096.5,1978,Fluviométrica,ANA/HIDROWEB
+RS0031,Estação Caí 31,RS,Caí,-28.5197,-57.5072,194.6,67411.1,2001,Fluviométrica com TM,ANA/HIDROWEB
+RS0032,Estação Sinos 32,RS,Sinos,-29.3432,-50.3288,548.3,15988.9,1984,Fluviométrica com TM,ANA/HIDROWEB
+RS0033,Estação Caí 33,RS,Caí,-28.1906,-52.7636,125.3,46151.5,1977,Fluviométrica,ANA/HIDROWEB
+RS0034,Estação Sinos 34,RS,Sinos,-32.123,-55.3983,758.9,24714.3,2003,Fluviométrica com TM,ANA/HIDROWEB
+RS0035,Estação Taquari 35,RS,Taquari,-30.0021,-53.1315,262.2,17228.0,1970,Fluviométrica com TM,ANA/HIDROWEB
+RS0036,Estação Gravataí 36,RS,Gravataí,-33.5988,-54.0181,148.3,20065.3,1985,Fluviométrica,ANA/HIDROWEB
+RS0037,Estação Caí 37,RS,Caí,-32.3542,-51.9888,673.5,14145.0,1987,Fluviométrica,ANA/HIDROWEB
+RS0038,Estação Guaíba 38,RS,Guaíba,-32.0847,-54.8849,428.8,50440.7,1982,Fluviométrica,ANA/HIDROWEB
+RS0039,Estação Taquari 39,RS,Taquari,-30.3282,-54.6804,560.4,21077.5,1974,Fluviométrica,ANA/HIDROWEB
+RS0040,Estação Guaíba 40,RS,Guaíba,-30.0146,-51.8074,230.9,21852.1,1974,Fluviométrica com TM,ANA/HIDROWEB
+RS0041,Estação Guaíba 41,RS,Guaíba,-29.3522,-50.2394,174.1,11777.7,2005,Fluviométrica com TM,ANA/HIDROWEB
+RS0042,Estação Gravataí 42,RS,Gravataí,-28.9899,-51.932,458.0,70839.2,1995,Fluviométrica com TM,ANA/HIDROWEB
+RS0043,Estação Caí 43,RS,Caí,-30.9249,-50.799,286.1,42993.0,1991,Fluviométrica,ANA/HIDROWEB
+RS0044,Estação Gravataí 44,RS,Gravataí,-30.3471,-53.5919,395.9,22637.5,1992,Fluviométrica,ANA/HIDROWEB
+RS0045,Estação Gravataí 45,RS,Gravataí,-31.5354,-56.0476,426.0,27255.9,1971,Fluviométrica,ANA/HIDROWEB
+RS0046,Estação Taquari 46,RS,Taquari,-29.6924,-55.6473,395.5,47772.0,1981,Fluviométrica,ANA/HIDROWEB
+RS0047,Estação Caí 47,RS,Caí,-27.0864,-51.585,478.6,33252.9,1992,Fluviométrica,ANA/HIDROWEB
+RS0048,Estação Jacuí 48,RS,Jacuí,-29.7739,-55.3128,680.6,39341.4,1980,Fluviométrica com TM,ANA/HIDROWEB
+RS0049,Estação Jacuí 49,RS,Jacuí,-28.8438,-56.4305,524.2,37594.3,1980,Fluviométrica,ANA/HIDROWEB
+RS0050,Estação Taquari 50,RS,Taquari,-32.1302,-55.1307,254.2,21262.9,1970,Fluviométrica,ANA/HIDROWEB
+RS0051,Estação Guaíba 51,RS,Guaíba,-31.7306,-49.895,612.5,36280.1,1985,Fluviométrica com TM,ANA/HIDROWEB
+RS0052,Estação Taquari 52,RS,Taquari,-30.0182,-54.3608,566.1,17578.3,1988,Fluviométrica,ANA/HIDROWEB
+RS0053,Estação Jacuí 53,RS,Jacuí,-33.4221,-50.2842,628.1,37775.1,2002,Fluviométrica,ANA/HIDROWEB
+RS0054,Estação Gravataí 54,RS,Gravataí,-32.1427,-55.8471,96.8,47226.3,2004,Fluviométrica com TM,ANA/HIDROWEB
+RS0055,Estação Gravataí 55,RS,Gravataí,-27.2183,-53.338,339.2,16831.5,1985,Fluviométrica,ANA/HIDROWEB
+RS0056,Estação Caí 56,RS,Caí,-28.9942,-52.321,276.8,10009.7,2001,Fluviométrica,ANA/HIDROWEB
+RS0057,Estação Taquari 57,RS,Taquari,-29.4653,-55.8194,545.5,21497.8,1984,Fluviométrica com TM,ANA/HIDROWEB
+RS0058,Estação Sinos 58,RS,Sinos,-32.8243,-54.0286,200.6,28656.7,1988,Fluviométrica com TM,ANA/HIDROWEB
