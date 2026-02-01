@@ -1,6 +1,6 @@
 # Modelo de Previsão de Enchentes - Sul do Brasil
 
-Sistema  de previsão de enchentes para Santa Catarina, Paraná e Rio Grande do Sul utilizando estatística avançada, modelos lineares, séries temporais, redes neurais, hidrologia computacional e equações diferenciais.
+Sistema  de previsão de enchentes para Santa Catarina, Paraná e Rio Grande do Sul utilizando estatística , modelos lineares, séries temporais, redes neurais, hidrologia computacional e equações diferenciais.
 
 **Autor:** Luiz Tiago Wilcke
 
